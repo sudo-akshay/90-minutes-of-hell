@@ -80,6 +80,13 @@
    "average": 35,
    "highest": 106,
    "finished": true,
+   "current": false
+  },
+  {
+   "event": 12,
+   "average": 46,
+   "highest": 115,
+   "finished": false,
    "current": true
   }
  ],
@@ -137,903 +144,6 @@
  ],
  "managers": [
   {
-   "entry": 7587350,
-   "name": "Akshay Prabhakar",
-   "team": "False 9 to 5",
-   "squad": [
-    {
-     "id": 1,
-     "xi": true
-    },
-    {
-     "id": 4,
-     "xi": true
-    },
-    {
-     "id": 566,
-     "xi": true
-    },
-    {
-     "id": 31,
-     "xi": true
-    },
-    {
-     "id": 115,
-     "xi": true
-    },
-    {
-     "id": 68,
-     "xi": true
-    },
-    {
-     "id": 124,
-     "xi": true
-    },
-    {
-     "id": 40,
-     "xi": true
-    },
-    {
-     "id": 79,
-     "xi": true
-    },
-    {
-     "id": 411,
-     "xi": true
-    },
-    {
-     "id": 166,
-     "xi": true
-    },
-    {
-     "id": 497,
-     "xi": false
-    },
-    {
-     "id": 53,
-     "xi": false
-    },
-    {
-     "id": 112,
-     "xi": false
-    },
-    {
-     "id": 129,
-     "xi": false
-    }
-   ],
-   "rank": 1,
-   "last_rank": 1,
-   "total": 667,
-   "gws": [
-    {
-     "event": 1,
-     "points": 48,
-     "total": 48,
-     "overall_rank": 4969899,
-     "value": 100.0,
-     "bank": 0.0,
-     "transfers": 0,
-     "hits": 0,
-     "bench": 3,
-     "chip": null,
-     "captain": "B.Fernandes",
-     "captain_mult": 2,
-     "captain_id": 426,
-     "pos": [
-      6,
-      11,
-      17,
-      14
-     ],
-     "xi": [
-      1,
-      8,
-      423,
-      539,
-      426,
-      427,
-      397,
-      237,
-      346,
-      411,
-      165
-     ],
-     "cmult": 2,
-     "cap": {
-      "name": "B.Fernandes",
-      "pts": 2
-     },
-     "best": {
-      "name": "João Pedro",
-      "pts": 11
-     }
-    },
-    {
-     "event": 2,
-     "points": 117,
-     "total": 165,
-     "overall_rank": 724567,
-     "value": 100.2,
-     "bank": 0.0,
-     "transfers": 0,
-     "hits": 0,
-     "bench": 2,
-     "chip": null,
-     "captain": "B.Fernandes",
-     "captain_mult": 2,
-     "captain_id": 426,
-     "pos": [
-      6,
-      15,
-      66,
-      30
-     ],
-     "xi": [
-      1,
-      8,
-      423,
-      259,
-      426,
-      427,
-      397,
-      237,
-      346,
-      411,
-      165
-     ],
-     "cmult": 2,
-     "cap": {
-      "name": "B.Fernandes",
-      "pts": 23
-     },
-     "best": {
-      "name": "B.Fernandes",
-      "pts": 23
-     }
-    },
-    {
-     "event": 3,
-     "points": 63,
-     "total": 228,
-     "overall_rank": 336710,
-     "value": 100.4,
-     "bank": 0.0,
-     "transfers": 1,
-     "hits": 0,
-     "bench": 7,
-     "chip": "3xc",
-     "captain": "Haaland",
-     "captain_mult": 3,
-     "captain_id": 411,
-     "pos": [
-      3,
-      12,
-      19,
-      29
-     ],
-     "xi": [
-      1,
-      8,
-      423,
-      277,
-      426,
-      427,
-      397,
-      237,
-      346,
-      411,
-      165
-     ],
-     "cmult": 3,
-     "cap": {
-      "name": "Haaland",
-      "pts": 9
-     },
-     "best": {
-      "name": "Haaland",
-      "pts": 9
-     }
-    },
-    {
-     "event": 4,
-     "points": 70,
-     "total": 298,
-     "overall_rank": 820064,
-     "value": 100.2,
-     "bank": 0.4,
-     "transfers": 1,
-     "hits": 0,
-     "bench": 2,
-     "chip": null,
-     "captain": "Haaland",
-     "captain_mult": 2,
-     "captain_id": 411,
-     "pos": [
-      14,
-      8,
-      8,
-      40
-     ],
-     "xi": [
-      1,
-      8,
-      173,
-      277,
-      426,
-      427,
-      397,
-      237,
-      346,
-      411,
-      165
-     ],
-     "cmult": 2,
-     "cap": {
-      "name": "Haaland",
-      "pts": 9
-     },
-     "best": {
-      "name": "Raya",
-      "pts": 14
-     }
-    },
-    {
-     "event": 5,
-     "points": 49,
-     "total": 347,
-     "overall_rank": 879943,
-     "value": 100.1,
-     "bank": 0.0,
-     "transfers": 2,
-     "hits": 0,
-     "bench": 4,
-     "chip": null,
-     "captain": "Haaland",
-     "captain_mult": 2,
-     "captain_id": 411,
-     "pos": [
-      1,
-      11,
-      23,
-      14
-     ],
-     "xi": [
-      1,
-      8,
-      173,
-      277,
-      426,
-      427,
-      397,
-      40,
-      346,
-      411,
-      464
-     ],
-     "cmult": 2,
-     "cap": {
-      "name": "Haaland",
-      "pts": 6
-     },
-     "best": {
-      "name": "Semenyo",
-      "pts": 17
-     }
-    },
-    {
-     "event": 6,
-     "points": 54,
-     "total": 401,
-     "overall_rank": 1530764,
-     "value": 100.3,
-     "bank": 0.0,
-     "transfers": 0,
-     "hits": 0,
-     "bench": 8,
-     "chip": null,
-     "captain": "Haaland",
-     "captain_mult": 2,
-     "captain_id": 411,
-     "pos": [
-      3,
-      14,
-      21,
-      16
-     ],
-     "xi": [
-      1,
-      8,
-      173,
-      277,
-      426,
-      427,
-      397,
-      40,
-      346,
-      411,
-      464
-     ],
-     "cmult": 2,
-     "cap": {
-      "name": "Haaland",
-      "pts": 6
-     },
-     "best": {
-      "name": "Calafiori",
-      "pts": 9
-     }
-    },
-    {
-     "event": 7,
-     "points": 70,
-     "total": 471,
-     "overall_rank": 1376386,
-     "value": 100.1,
-     "bank": 0.0,
-     "transfers": 0,
-     "hits": 0,
-     "bench": 5,
-     "chip": null,
-     "captain": "Haaland",
-     "captain_mult": 2,
-     "captain_id": 411,
-     "pos": [
-      9,
-      13,
-      12,
-      36
-     ],
-     "xi": [
-      1,
-      8,
-      173,
-      277,
-      426,
-      427,
-      397,
-      40,
-      346,
-      411,
-      464
-     ],
-     "cmult": 2,
-     "cap": {
-      "name": "Haaland",
-      "pts": 13
-     },
-     "best": {
-      "name": "Haaland",
-      "pts": 13
-     }
-    },
-    {
-     "event": 8,
-     "points": 40,
-     "total": 511,
-     "overall_rank": 1698949,
-     "value": 100.2,
-     "bank": 0.0,
-     "transfers": 2,
-     "hits": 0,
-     "bench": 0,
-     "chip": null,
-     "captain": "Haaland",
-     "captain_mult": 2,
-     "captain_id": 411,
-     "pos": [
-      7,
-      9,
-      6,
-      18
-     ],
-     "xi": [
-      1,
-      8,
-      173,
-      277,
-      259,
-      175,
-      427,
-      156,
-      40,
-      346,
-      411
-     ],
-     "cmult": 2,
-     "cap": {
-      "name": "Haaland",
-      "pts": 8
-     },
-     "best": {
-      "name": "Haaland",
-      "pts": 8
-     }
-    },
-    {
-     "event": 9,
-     "points": 45,
-     "total": 556,
-     "overall_rank": 2083682,
-     "value": 100.5,
-     "bank": 6.3,
-     "transfers": 2,
-     "hits": 0,
-     "bench": 5,
-     "chip": null,
-     "captain": "Haaland",
-     "captain_mult": 2,
-     "captain_id": 411,
-     "pos": [
-      5,
-      9,
-      16,
-      15
-     ],
-     "xi": [
-      1,
-      8,
-      259,
-      277,
-      68,
-      427,
-      156,
-      40,
-      346,
-      411,
-      166
-     ],
-     "cmult": 2,
-     "cap": {
-      "name": "Haaland",
-      "pts": 2
-     },
-     "best": {
-      "name": "Rogers",
-      "pts": 9
-     }
-    },
-    {
-     "event": 10,
-     "points": 70,
-     "total": 626,
-     "overall_rank": 1664619,
-     "value": 100.3,
-     "bank": 0.0,
-     "transfers": 0,
-     "hits": 0,
-     "bench": 9,
-     "chip": "wildcard",
-     "captain": "Haaland",
-     "captain_mult": 2,
-     "captain_id": 411,
-     "pos": [
-      6,
-      25,
-      15,
-      24
-     ],
-     "xi": [
-      1,
-      4,
-      566,
-      31,
-      115,
-      68,
-      124,
-      40,
-      79,
-      411,
-      166
-     ],
-     "cmult": 2,
-     "cap": {
-      "name": "Haaland",
-      "pts": 2
-     },
-     "best": {
-      "name": "N.Jackson",
-      "pts": 11
-     }
-    },
-    {
-     "event": 11,
-     "points": 41,
-     "total": 667,
-     "overall_rank": 1486283,
-     "value": 101.3,
-     "bank": 0.0,
-     "transfers": 0,
-     "hits": 0,
-     "bench": 10,
-     "chip": null,
-     "captain": "Haaland",
-     "captain_mult": 2,
-     "captain_id": 411,
-     "pos": [
-      1,
-      11,
-      17,
-      12
-     ],
-     "xi": [
-      1,
-      4,
-      566,
-      31,
-      115,
-      68,
-      124,
-      40,
-      79,
-      411,
-      166
-     ],
-     "cmult": 2,
-     "cap": {
-      "name": "Haaland",
-      "pts": 2
-     },
-     "best": {
-      "name": "Silva",
-      "pts": 8
-     }
-    }
-   ],
-   "past": [
-    {
-     "season_name": "2020/21",
-     "total_points": 2147,
-     "rank": 1301110,
-     "rank_percentage": "16"
-    },
-    {
-     "season_name": "2021/22",
-     "total_points": 1892,
-     "rank": 3849963,
-     "rank_percentage": "42"
-    },
-    {
-     "season_name": "2022/23",
-     "total_points": 2209,
-     "rank": 2580824,
-     "rank_percentage": "23"
-    },
-    {
-     "season_name": "2024/25",
-     "total_points": 2081,
-     "rank": 4529911,
-     "rank_percentage": "40"
-    },
-    {
-     "season_name": "2025/26",
-     "total_points": 1891,
-     "rank": 6068509,
-     "rank_percentage": "47"
-    }
-   ],
-   "chips": [
-    {
-     "name": "3xc",
-     "time": "2026-09-04T15:56:18.167001Z",
-     "event": 3
-    },
-    {
-     "name": "wildcard",
-     "time": "2026-11-06T18:12:55.782792Z",
-     "event": 10
-    }
-   ],
-   "transfers_log": [
-    {
-     "event": 3,
-     "in": {
-      "id": 277,
-      "name": "Egan",
-      "cost": 4.0
-     },
-     "out": {
-      "id": 539,
-      "name": "O'Nien",
-      "cost": 4.0
-     },
-     "pts_in": 21,
-     "pts_out": 25,
-     "delta": -4,
-     "chip": "3xc",
-     "weeks": 9
-    },
-    {
-     "event": 4,
-     "in": {
-      "id": 173,
-      "name": "Thomas",
-      "cost": 4.0
-     },
-     "out": {
-      "id": 423,
-      "name": "Shaw",
-      "cost": 4.4
-     },
-     "pts_in": 20,
-     "pts_out": 5,
-     "delta": 15,
-     "chip": null,
-     "weeks": 8
-    },
-    {
-     "event": 5,
-     "in": {
-      "id": 40,
-      "name": "Rogers",
-      "cost": 7.7
-     },
-     "out": {
-      "id": 237,
-      "name": "Ndiaye",
-      "cost": 5.9
-     },
-     "pts_in": 30,
-     "pts_out": 22,
-     "delta": 8,
-     "chip": null,
-     "weeks": 7
-    },
-    {
-     "event": 5,
-     "in": {
-      "id": 464,
-      "name": "Wissa",
-      "cost": 6.2
-     },
-     "out": {
-      "id": 165,
-      "name": "João Pedro",
-      "cost": 7.6
-     },
-     "pts_in": 8,
-     "pts_out": 14,
-     "delta": -6,
-     "chip": null,
-     "weeks": 7
-    },
-    {
-     "event": 8,
-     "in": {
-      "id": 165,
-      "name": "João Pedro",
-      "cost": 7.9
-     },
-     "out": {
-      "id": 464,
-      "name": "Wissa",
-      "cost": 6.1
-     },
-     "pts_in": 0,
-     "pts_out": 5,
-     "delta": -5,
-     "chip": null,
-     "weeks": 4
-    },
-    {
-     "event": 8,
-     "in": {
-      "id": 156,
-      "name": "Neto",
-      "cost": 6.5
-     },
-     "out": {
-      "id": 397,
-      "name": "Semenyo",
-      "cost": 8.3
-     },
-     "pts_in": 8,
-     "pts_out": 0,
-     "delta": 8,
-     "chip": null,
-     "weeks": 4
-    },
-    {
-     "event": 9,
-     "in": {
-      "id": 68,
-      "name": "Tavernier",
-      "cost": 6.4
-     },
-     "out": {
-      "id": 426,
-      "name": "B.Fernandes",
-      "cost": 11.7
-     },
-     "pts_in": 14,
-     "pts_out": 14,
-     "delta": 0,
-     "chip": null,
-     "weeks": 3
-    },
-    {
-     "event": 9,
-     "in": {
-      "id": 166,
-      "name": "N.Jackson",
-      "cost": 6.8
-     },
-     "out": {
-      "id": 165,
-      "name": "João Pedro",
-      "cost": 7.8
-     },
-     "pts_in": 22,
-     "pts_out": 0,
-     "delta": 22,
-     "chip": null,
-     "weeks": 3
-    },
-    {
-     "event": 10,
-     "in": {
-      "id": 4,
-      "name": "Gabriel",
-      "cost": 8.0
-     },
-     "out": {
-      "id": 8,
-      "name": "Calafiori",
-      "cost": 5.7
-     },
-     "pts_in": 9,
-     "pts_out": 7,
-     "delta": 2,
-     "chip": "wildcard",
-     "weeks": 2
-    },
-    {
-     "event": 10,
-     "in": {
-      "id": 53,
-      "name": "Manzambi",
-      "cost": 6.2
-     },
-     "out": {
-      "id": 212,
-      "name": "Hughes",
-      "cost": 4.3
-     },
-     "pts_in": 3,
-     "pts_out": 0,
-     "delta": 3,
-     "chip": "wildcard",
-     "weeks": 2
-    },
-    {
-     "event": 10,
-     "in": {
-      "id": 112,
-      "name": "Van Hecke",
-      "cost": 5.0
-     },
-     "out": {
-      "id": 173,
-      "name": "Thomas",
-      "cost": 4.0
-     },
-     "pts_in": 10,
-     "pts_out": 3,
-     "delta": 7,
-     "chip": "wildcard",
-     "weeks": 2
-    },
-    {
-     "event": 10,
-     "in": {
-      "id": 129,
-      "name": "Ayari",
-      "cost": 5.4
-     },
-     "out": {
-      "id": 427,
-      "name": "Mbeumo",
-      "cost": 7.9
-     },
-     "pts_in": 6,
-     "pts_out": 3,
-     "delta": 3,
-     "chip": "wildcard",
-     "weeks": 2
-    },
-    {
-     "event": 10,
-     "in": {
-      "id": 124,
-      "name": "Groß",
-      "cost": 6.2
-     },
-     "out": {
-      "id": 156,
-      "name": "Neto",
-      "cost": 6.5
-     },
-     "pts_in": 14,
-     "pts_out": 2,
-     "delta": 12,
-     "chip": "wildcard",
-     "weeks": 2
-    },
-    {
-     "event": 10,
-     "in": {
-      "id": 79,
-      "name": "Evanilson",
-      "cost": 6.4
-     },
-     "out": {
-      "id": 346,
-      "name": "Calvert-Lewin",
-      "cost": 6.0
-     },
-     "pts_in": 15,
-     "pts_out": 11,
-     "delta": 4,
-     "chip": "wildcard",
-     "weeks": 2
-    },
-    {
-     "event": 10,
-     "in": {
-      "id": 566,
-      "name": "Silva",
-      "cost": 5.1
-     },
-     "out": {
-      "id": 175,
-      "name": "van Ewijk",
-      "cost": 3.9
-     },
-     "pts_in": 11,
-     "pts_out": 2,
-     "delta": 9,
-     "chip": "wildcard",
-     "weeks": 2
-    },
-    {
-     "event": 10,
-     "in": {
-      "id": 115,
-      "name": "De Cuyper",
-      "cost": 5.4
-     },
-     "out": {
-      "id": 259,
-      "name": "Diop",
-      "cost": 3.9
-     },
-     "pts_in": 7,
-     "pts_out": 1,
-     "delta": 6,
-     "chip": "wildcard",
-     "weeks": 2
-    },
-    {
-     "event": 10,
-     "in": {
-      "id": 31,
-      "name": "Konsa",
-      "cost": 4.8
-     },
-     "out": {
-      "id": 277,
-      "name": "Egan",
-      "cost": 4.0
-     },
-     "pts_in": 9,
-     "pts_out": 2,
-     "delta": 7,
-     "chip": "wildcard",
-     "weeks": 2
-    }
-   ]
-  },
-  {
    "entry": 7598024,
    "name": "Nabrique Iglesias",
    "team": "HaaLand Rovers",
@@ -1067,11 +177,11 @@
      "xi": true
     },
     {
-     "id": 399,
+     "id": 127,
      "xi": true
     },
     {
-     "id": 127,
+     "id": 557,
      "xi": true
     },
     {
@@ -1087,11 +197,11 @@
      "xi": false
     },
     {
-     "id": 165,
+     "id": 399,
      "xi": false
     },
     {
-     "id": 557,
+     "id": 165,
      "xi": false
     },
     {
@@ -1099,9 +209,9 @@
      "xi": false
     }
    ],
-   "rank": 2,
+   "rank": 1,
    "last_rank": 2,
-   "total": 656,
+   "total": 721,
    "gws": [
     {
      "event": 1,
@@ -1575,6 +685,50 @@
       "name": "Kinsky",
       "pts": 7
      }
+    },
+    {
+     "event": 12,
+     "points": 65,
+     "total": 721,
+     "overall_rank": 1366304,
+     "value": 100.8,
+     "bank": 1.4,
+     "transfers": 0,
+     "hits": 0,
+     "bench": 1,
+     "chip": null,
+     "captain": "Haaland",
+     "captain_mult": 2,
+     "captain_id": 411,
+     "pos": [
+      6,
+      16,
+      18,
+      25
+     ],
+     "xi": [
+      496,
+      31,
+      8,
+      87,
+      259,
+      480,
+      154,
+      127,
+      557,
+      411,
+      79
+     ],
+     "cmult": 2,
+     "cap": {
+      "name": "Haaland",
+      "pts": 9
+     },
+     "best": {
+      "name": "Ajer",
+      "pts": 14
+     },
+     "live": true
     }
    ],
    "past": [
@@ -1630,10 +784,10 @@
       "cost": 8.0
      },
      "pts_in": 33,
-     "pts_out": 34,
-     "delta": -1,
+     "pts_out": 35,
+     "delta": -2,
      "chip": "3xc",
-     "weeks": 9
+     "weeks": 10
     },
     {
      "event": 4,
@@ -1647,11 +801,11 @@
       "name": "Rodon",
       "cost": 4.4
      },
-     "pts_in": 53,
+     "pts_in": 54,
      "pts_out": 2,
-     "delta": 51,
+     "delta": 52,
      "chip": null,
-     "weeks": 8
+     "weeks": 9
     },
     {
      "event": 4,
@@ -1665,11 +819,11 @@
       "name": "B.Fernandes",
       "cost": 12.0
      },
-     "pts_in": 28,
-     "pts_out": 20,
-     "delta": 8,
+     "pts_in": 30,
+     "pts_out": 24,
+     "delta": 6,
      "chip": null,
-     "weeks": 8
+     "weeks": 9
     },
     {
      "event": 5,
@@ -1683,11 +837,11 @@
       "name": "Szoboszlai",
       "cost": 7.0
      },
-     "pts_in": 15,
-     "pts_out": 20,
-     "delta": -5,
+     "pts_in": 28,
+     "pts_out": 30,
+     "delta": -2,
      "chip": null,
-     "weeks": 7
+     "weeks": 8
     },
     {
      "event": 8,
@@ -1701,11 +855,952 @@
       "name": "Calvert-Lewin",
       "cost": 6.0
      },
-     "pts_in": 30,
-     "pts_out": 15,
+     "pts_in": 37,
+     "pts_out": 22,
      "delta": 15,
      "chip": null,
+     "weeks": 5
+    }
+   ]
+  },
+  {
+   "entry": 7587350,
+   "name": "Akshay Prabhakar",
+   "team": "False 9 to 5",
+   "squad": [
+    {
+     "id": 1,
+     "xi": true
+    },
+    {
+     "id": 4,
+     "xi": true
+    },
+    {
+     "id": 566,
+     "xi": true
+    },
+    {
+     "id": 31,
+     "xi": true
+    },
+    {
+     "id": 115,
+     "xi": true
+    },
+    {
+     "id": 68,
+     "xi": true
+    },
+    {
+     "id": 124,
+     "xi": true
+    },
+    {
+     "id": 40,
+     "xi": true
+    },
+    {
+     "id": 79,
+     "xi": true
+    },
+    {
+     "id": 411,
+     "xi": true
+    },
+    {
+     "id": 166,
+     "xi": true
+    },
+    {
+     "id": 497,
+     "xi": false
+    },
+    {
+     "id": 53,
+     "xi": false
+    },
+    {
+     "id": 112,
+     "xi": false
+    },
+    {
+     "id": 129,
+     "xi": false
+    }
+   ],
+   "rank": 2,
+   "last_rank": 1,
+   "total": 718,
+   "gws": [
+    {
+     "event": 1,
+     "points": 48,
+     "total": 48,
+     "overall_rank": 4969899,
+     "value": 100.0,
+     "bank": 0.0,
+     "transfers": 0,
+     "hits": 0,
+     "bench": 3,
+     "chip": null,
+     "captain": "B.Fernandes",
+     "captain_mult": 2,
+     "captain_id": 426,
+     "pos": [
+      6,
+      11,
+      17,
+      14
+     ],
+     "xi": [
+      1,
+      8,
+      423,
+      539,
+      426,
+      427,
+      397,
+      237,
+      346,
+      411,
+      165
+     ],
+     "cmult": 2,
+     "cap": {
+      "name": "B.Fernandes",
+      "pts": 2
+     },
+     "best": {
+      "name": "João Pedro",
+      "pts": 11
+     }
+    },
+    {
+     "event": 2,
+     "points": 117,
+     "total": 165,
+     "overall_rank": 724567,
+     "value": 100.2,
+     "bank": 0.0,
+     "transfers": 0,
+     "hits": 0,
+     "bench": 2,
+     "chip": null,
+     "captain": "B.Fernandes",
+     "captain_mult": 2,
+     "captain_id": 426,
+     "pos": [
+      6,
+      15,
+      66,
+      30
+     ],
+     "xi": [
+      1,
+      8,
+      423,
+      259,
+      426,
+      427,
+      397,
+      237,
+      346,
+      411,
+      165
+     ],
+     "cmult": 2,
+     "cap": {
+      "name": "B.Fernandes",
+      "pts": 23
+     },
+     "best": {
+      "name": "B.Fernandes",
+      "pts": 23
+     }
+    },
+    {
+     "event": 3,
+     "points": 63,
+     "total": 228,
+     "overall_rank": 336710,
+     "value": 100.4,
+     "bank": 0.0,
+     "transfers": 1,
+     "hits": 0,
+     "bench": 7,
+     "chip": "3xc",
+     "captain": "Haaland",
+     "captain_mult": 3,
+     "captain_id": 411,
+     "pos": [
+      3,
+      12,
+      19,
+      29
+     ],
+     "xi": [
+      1,
+      8,
+      423,
+      277,
+      426,
+      427,
+      397,
+      237,
+      346,
+      411,
+      165
+     ],
+     "cmult": 3,
+     "cap": {
+      "name": "Haaland",
+      "pts": 9
+     },
+     "best": {
+      "name": "Haaland",
+      "pts": 9
+     }
+    },
+    {
+     "event": 4,
+     "points": 70,
+     "total": 298,
+     "overall_rank": 820064,
+     "value": 100.2,
+     "bank": 0.4,
+     "transfers": 1,
+     "hits": 0,
+     "bench": 2,
+     "chip": null,
+     "captain": "Haaland",
+     "captain_mult": 2,
+     "captain_id": 411,
+     "pos": [
+      14,
+      8,
+      8,
+      40
+     ],
+     "xi": [
+      1,
+      8,
+      173,
+      277,
+      426,
+      427,
+      397,
+      237,
+      346,
+      411,
+      165
+     ],
+     "cmult": 2,
+     "cap": {
+      "name": "Haaland",
+      "pts": 9
+     },
+     "best": {
+      "name": "Raya",
+      "pts": 14
+     }
+    },
+    {
+     "event": 5,
+     "points": 49,
+     "total": 347,
+     "overall_rank": 879943,
+     "value": 100.1,
+     "bank": 0.0,
+     "transfers": 2,
+     "hits": 0,
+     "bench": 4,
+     "chip": null,
+     "captain": "Haaland",
+     "captain_mult": 2,
+     "captain_id": 411,
+     "pos": [
+      1,
+      11,
+      23,
+      14
+     ],
+     "xi": [
+      1,
+      8,
+      173,
+      277,
+      426,
+      427,
+      397,
+      40,
+      346,
+      411,
+      464
+     ],
+     "cmult": 2,
+     "cap": {
+      "name": "Haaland",
+      "pts": 6
+     },
+     "best": {
+      "name": "Semenyo",
+      "pts": 17
+     }
+    },
+    {
+     "event": 6,
+     "points": 54,
+     "total": 401,
+     "overall_rank": 1530764,
+     "value": 100.3,
+     "bank": 0.0,
+     "transfers": 0,
+     "hits": 0,
+     "bench": 8,
+     "chip": null,
+     "captain": "Haaland",
+     "captain_mult": 2,
+     "captain_id": 411,
+     "pos": [
+      3,
+      14,
+      21,
+      16
+     ],
+     "xi": [
+      1,
+      8,
+      173,
+      277,
+      426,
+      427,
+      397,
+      40,
+      346,
+      411,
+      464
+     ],
+     "cmult": 2,
+     "cap": {
+      "name": "Haaland",
+      "pts": 6
+     },
+     "best": {
+      "name": "Calafiori",
+      "pts": 9
+     }
+    },
+    {
+     "event": 7,
+     "points": 70,
+     "total": 471,
+     "overall_rank": 1376386,
+     "value": 100.1,
+     "bank": 0.0,
+     "transfers": 0,
+     "hits": 0,
+     "bench": 5,
+     "chip": null,
+     "captain": "Haaland",
+     "captain_mult": 2,
+     "captain_id": 411,
+     "pos": [
+      9,
+      13,
+      12,
+      36
+     ],
+     "xi": [
+      1,
+      8,
+      173,
+      277,
+      426,
+      427,
+      397,
+      40,
+      346,
+      411,
+      464
+     ],
+     "cmult": 2,
+     "cap": {
+      "name": "Haaland",
+      "pts": 13
+     },
+     "best": {
+      "name": "Haaland",
+      "pts": 13
+     }
+    },
+    {
+     "event": 8,
+     "points": 40,
+     "total": 511,
+     "overall_rank": 1698949,
+     "value": 100.2,
+     "bank": 0.0,
+     "transfers": 2,
+     "hits": 0,
+     "bench": 0,
+     "chip": null,
+     "captain": "Haaland",
+     "captain_mult": 2,
+     "captain_id": 411,
+     "pos": [
+      7,
+      9,
+      6,
+      18
+     ],
+     "xi": [
+      1,
+      8,
+      173,
+      277,
+      259,
+      175,
+      427,
+      156,
+      40,
+      346,
+      411
+     ],
+     "cmult": 2,
+     "cap": {
+      "name": "Haaland",
+      "pts": 8
+     },
+     "best": {
+      "name": "Haaland",
+      "pts": 8
+     }
+    },
+    {
+     "event": 9,
+     "points": 45,
+     "total": 556,
+     "overall_rank": 2083682,
+     "value": 100.5,
+     "bank": 6.3,
+     "transfers": 2,
+     "hits": 0,
+     "bench": 5,
+     "chip": null,
+     "captain": "Haaland",
+     "captain_mult": 2,
+     "captain_id": 411,
+     "pos": [
+      5,
+      9,
+      16,
+      15
+     ],
+     "xi": [
+      1,
+      8,
+      259,
+      277,
+      68,
+      427,
+      156,
+      40,
+      346,
+      411,
+      166
+     ],
+     "cmult": 2,
+     "cap": {
+      "name": "Haaland",
+      "pts": 2
+     },
+     "best": {
+      "name": "Rogers",
+      "pts": 9
+     }
+    },
+    {
+     "event": 10,
+     "points": 70,
+     "total": 626,
+     "overall_rank": 1664619,
+     "value": 100.3,
+     "bank": 0.0,
+     "transfers": 0,
+     "hits": 0,
+     "bench": 9,
+     "chip": "wildcard",
+     "captain": "Haaland",
+     "captain_mult": 2,
+     "captain_id": 411,
+     "pos": [
+      6,
+      25,
+      15,
+      24
+     ],
+     "xi": [
+      1,
+      4,
+      566,
+      31,
+      115,
+      68,
+      124,
+      40,
+      79,
+      411,
+      166
+     ],
+     "cmult": 2,
+     "cap": {
+      "name": "Haaland",
+      "pts": 2
+     },
+     "best": {
+      "name": "N.Jackson",
+      "pts": 11
+     }
+    },
+    {
+     "event": 11,
+     "points": 41,
+     "total": 667,
+     "overall_rank": 1486283,
+     "value": 101.3,
+     "bank": 0.0,
+     "transfers": 0,
+     "hits": 0,
+     "bench": 10,
+     "chip": null,
+     "captain": "Haaland",
+     "captain_mult": 2,
+     "captain_id": 411,
+     "pos": [
+      1,
+      11,
+      17,
+      12
+     ],
+     "xi": [
+      1,
+      4,
+      566,
+      31,
+      115,
+      68,
+      124,
+      40,
+      79,
+      411,
+      166
+     ],
+     "cmult": 2,
+     "cap": {
+      "name": "Haaland",
+      "pts": 2
+     },
+     "best": {
+      "name": "Silva",
+      "pts": 8
+     }
+    },
+    {
+     "event": 12,
+     "points": 51,
+     "total": 718,
+     "overall_rank": 1470683,
+     "value": 101.7,
+     "bank": 0.0,
+     "transfers": 0,
+     "hits": 0,
+     "bench": 18,
+     "chip": null,
+     "captain": "Haaland",
+     "captain_mult": 2,
+     "captain_id": 411,
+     "pos": [
+      2,
+      8,
+      14,
+      27
+     ],
+     "xi": [
+      1,
+      4,
+      566,
+      31,
+      115,
+      68,
+      124,
+      40,
+      79,
+      411,
+      166
+     ],
+     "cmult": 2,
+     "cap": {
+      "name": "Haaland",
+      "pts": 9
+     },
+     "best": {
+      "name": "Tavernier",
+      "pts": 10
+     },
+     "live": true
+    }
+   ],
+   "past": [
+    {
+     "season_name": "2020/21",
+     "total_points": 2147,
+     "rank": 1301110,
+     "rank_percentage": "16"
+    },
+    {
+     "season_name": "2021/22",
+     "total_points": 1892,
+     "rank": 3849963,
+     "rank_percentage": "42"
+    },
+    {
+     "season_name": "2022/23",
+     "total_points": 2209,
+     "rank": 2580824,
+     "rank_percentage": "23"
+    },
+    {
+     "season_name": "2024/25",
+     "total_points": 2081,
+     "rank": 4529911,
+     "rank_percentage": "40"
+    },
+    {
+     "season_name": "2025/26",
+     "total_points": 1891,
+     "rank": 6068509,
+     "rank_percentage": "47"
+    }
+   ],
+   "chips": [
+    {
+     "name": "3xc",
+     "time": "2026-09-04T15:56:18.167001Z",
+     "event": 3
+    },
+    {
+     "name": "wildcard",
+     "time": "2026-11-06T18:12:55.782792Z",
+     "event": 10
+    }
+   ],
+   "transfers_log": [
+    {
+     "event": 3,
+     "in": {
+      "id": 277,
+      "name": "Egan",
+      "cost": 4.0
+     },
+     "out": {
+      "id": 539,
+      "name": "O'Nien",
+      "cost": 4.0
+     },
+     "pts_in": 21,
+     "pts_out": 28,
+     "delta": -7,
+     "chip": "3xc",
+     "weeks": 10
+    },
+    {
+     "event": 4,
+     "in": {
+      "id": 173,
+      "name": "Thomas",
+      "cost": 4.0
+     },
+     "out": {
+      "id": 423,
+      "name": "Shaw",
+      "cost": 4.4
+     },
+     "pts_in": 21,
+     "pts_out": 5,
+     "delta": 16,
+     "chip": null,
+     "weeks": 9
+    },
+    {
+     "event": 5,
+     "in": {
+      "id": 40,
+      "name": "Rogers",
+      "cost": 7.7
+     },
+     "out": {
+      "id": 237,
+      "name": "Ndiaye",
+      "cost": 5.9
+     },
+     "pts_in": 32,
+     "pts_out": 23,
+     "delta": 9,
+     "chip": null,
+     "weeks": 8
+    },
+    {
+     "event": 5,
+     "in": {
+      "id": 464,
+      "name": "Wissa",
+      "cost": 6.2
+     },
+     "out": {
+      "id": 165,
+      "name": "João Pedro",
+      "cost": 7.6
+     },
+     "pts_in": 8,
+     "pts_out": 14,
+     "delta": -6,
+     "chip": null,
+     "weeks": 8
+    },
+    {
+     "event": 8,
+     "in": {
+      "id": 165,
+      "name": "João Pedro",
+      "cost": 7.9
+     },
+     "out": {
+      "id": 464,
+      "name": "Wissa",
+      "cost": 6.1
+     },
+     "pts_in": 0,
+     "pts_out": 5,
+     "delta": -5,
+     "chip": null,
+     "weeks": 5
+    },
+    {
+     "event": 8,
+     "in": {
+      "id": 156,
+      "name": "Neto",
+      "cost": 6.5
+     },
+     "out": {
+      "id": 397,
+      "name": "Semenyo",
+      "cost": 8.3
+     },
+     "pts_in": 17,
+     "pts_out": 0,
+     "delta": 17,
+     "chip": null,
+     "weeks": 5
+    },
+    {
+     "event": 9,
+     "in": {
+      "id": 68,
+      "name": "Tavernier",
+      "cost": 6.4
+     },
+     "out": {
+      "id": 426,
+      "name": "B.Fernandes",
+      "cost": 11.7
+     },
+     "pts_in": 24,
+     "pts_out": 18,
+     "delta": 6,
+     "chip": null,
      "weeks": 4
+    },
+    {
+     "event": 9,
+     "in": {
+      "id": 166,
+      "name": "N.Jackson",
+      "cost": 6.8
+     },
+     "out": {
+      "id": 165,
+      "name": "João Pedro",
+      "cost": 7.8
+     },
+     "pts_in": 24,
+     "pts_out": 0,
+     "delta": 24,
+     "chip": null,
+     "weeks": 4
+    },
+    {
+     "event": 10,
+     "in": {
+      "id": 4,
+      "name": "Gabriel",
+      "cost": 8.0
+     },
+     "out": {
+      "id": 8,
+      "name": "Calafiori",
+      "cost": 5.7
+     },
+     "pts_in": 10,
+     "pts_out": 7,
+     "delta": 3,
+     "chip": "wildcard",
+     "weeks": 3
+    },
+    {
+     "event": 10,
+     "in": {
+      "id": 53,
+      "name": "Manzambi",
+      "cost": 6.2
+     },
+     "out": {
+      "id": 212,
+      "name": "Hughes",
+      "cost": 4.3
+     },
+     "pts_in": 12,
+     "pts_out": 0,
+     "delta": 12,
+     "chip": "wildcard",
+     "weeks": 3
+    },
+    {
+     "event": 10,
+     "in": {
+      "id": 112,
+      "name": "Van Hecke",
+      "cost": 5.0
+     },
+     "out": {
+      "id": 173,
+      "name": "Thomas",
+      "cost": 4.0
+     },
+     "pts_in": 17,
+     "pts_out": 4,
+     "delta": 13,
+     "chip": "wildcard",
+     "weeks": 3
+    },
+    {
+     "event": 10,
+     "in": {
+      "id": 129,
+      "name": "Ayari",
+      "cost": 5.4
+     },
+     "out": {
+      "id": 427,
+      "name": "Mbeumo",
+      "cost": 7.9
+     },
+     "pts_in": 8,
+     "pts_out": 4,
+     "delta": 4,
+     "chip": "wildcard",
+     "weeks": 3
+    },
+    {
+     "event": 10,
+     "in": {
+      "id": 124,
+      "name": "Groß",
+      "cost": 6.2
+     },
+     "out": {
+      "id": 156,
+      "name": "Neto",
+      "cost": 6.5
+     },
+     "pts_in": 16,
+     "pts_out": 11,
+     "delta": 5,
+     "chip": "wildcard",
+     "weeks": 3
+    },
+    {
+     "event": 10,
+     "in": {
+      "id": 79,
+      "name": "Evanilson",
+      "cost": 6.4
+     },
+     "out": {
+      "id": 346,
+      "name": "Calvert-Lewin",
+      "cost": 6.0
+     },
+     "pts_in": 22,
+     "pts_out": 18,
+     "delta": 4,
+     "chip": "wildcard",
+     "weeks": 3
+    },
+    {
+     "event": 10,
+     "in": {
+      "id": 566,
+      "name": "Silva",
+      "cost": 5.1
+     },
+     "out": {
+      "id": 175,
+      "name": "van Ewijk",
+      "cost": 3.9
+     },
+     "pts_in": 15,
+     "pts_out": 3,
+     "delta": 12,
+     "chip": "wildcard",
+     "weeks": 3
+    },
+    {
+     "event": 10,
+     "in": {
+      "id": 115,
+      "name": "De Cuyper",
+      "cost": 5.4
+     },
+     "out": {
+      "id": 259,
+      "name": "Diop",
+      "cost": 3.9
+     },
+     "pts_in": 9,
+     "pts_out": 2,
+     "delta": 7,
+     "chip": "wildcard",
+     "weeks": 3
+    },
+    {
+     "event": 10,
+     "in": {
+      "id": 31,
+      "name": "Konsa",
+      "cost": 4.8
+     },
+     "out": {
+      "id": 277,
+      "name": "Egan",
+      "cost": 4.0
+     },
+     "pts_in": 10,
+     "pts_out": 2,
+     "delta": 8,
+     "chip": "wildcard",
+     "weeks": 3
     }
    ]
   },
@@ -1719,15 +1814,15 @@
      "xi": true
     },
     {
+     "id": 503,
+     "xi": true
+    },
+    {
      "id": 8,
      "xi": true
     },
     {
      "id": 113,
-     "xi": true
-    },
-    {
-     "id": 499,
      "xi": true
     },
     {
@@ -1763,7 +1858,7 @@
      "xi": false
     },
     {
-     "id": 503,
+     "id": 499,
      "xi": false
     },
     {
@@ -1776,8 +1871,8 @@
     }
    ],
    "rank": 3,
-   "last_rank": 4,
-   "total": 639,
+   "last_rank": 3,
+   "total": 697,
    "gws": [
     {
      "event": 1,
@@ -2251,6 +2346,50 @@
       "name": "Pedro Porro",
       "pts": 11
      }
+    },
+    {
+     "event": 12,
+     "points": 58,
+     "total": 697,
+     "overall_rank": 2288468,
+     "value": 102.2,
+     "bank": 4.6,
+     "transfers": 0,
+     "hits": 0,
+     "bench": 4,
+     "chip": null,
+     "captain": "Haaland",
+     "captain_mult": 2,
+     "captain_id": 411,
+     "pos": [
+      2,
+      8,
+      23,
+      25
+     ],
+     "xi": [
+      1,
+      503,
+      8,
+      113,
+      31,
+      124,
+      53,
+      40,
+      68,
+      411,
+      79
+     ],
+     "cmult": 2,
+     "cap": {
+      "name": "Haaland",
+      "pts": 9
+     },
+     "best": {
+      "name": "Tavernier",
+      "pts": 10
+     },
+     "live": true
     }
    ],
    "past": [
@@ -2305,11 +2444,11 @@
       "name": "E.Le Fée",
       "cost": 6.0
      },
-     "pts_in": 19,
-     "pts_out": 47,
-     "delta": -28,
+     "pts_in": 22,
+     "pts_out": 48,
+     "delta": -26,
      "chip": null,
-     "weeks": 10
+     "weeks": 11
     },
     {
      "event": 3,
@@ -2327,7 +2466,7 @@
      "pts_out": 1,
      "delta": 10,
      "chip": "3xc",
-     "weeks": 9
+     "weeks": 10
     },
     {
      "event": 4,
@@ -2341,11 +2480,11 @@
       "name": "Wissa",
       "cost": 6.1
      },
-     "pts_in": 45,
+     "pts_in": 47,
      "pts_out": 10,
-     "delta": 35,
+     "delta": 37,
      "chip": null,
-     "weeks": 8
+     "weeks": 9
     },
     {
      "event": 5,
@@ -2359,11 +2498,11 @@
       "name": "Semenyo",
       "cost": 8.4
      },
-     "pts_in": 41,
+     "pts_in": 43,
      "pts_out": 21,
-     "delta": 20,
+     "delta": 22,
      "chip": null,
-     "weeks": 7
+     "weeks": 8
     },
     {
      "event": 6,
@@ -2377,11 +2516,11 @@
       "name": "Martinez",
       "cost": 4.9
      },
-     "pts_in": 16,
-     "pts_out": 3,
-     "delta": 13,
+     "pts_in": 26,
+     "pts_out": 2,
+     "delta": 24,
      "chip": null,
-     "weeks": 6
+     "weeks": 7
     },
     {
      "event": 9,
@@ -2395,11 +2534,11 @@
       "name": "Barry",
       "cost": 5.6
      },
-     "pts_in": 24,
-     "pts_out": 27,
-     "delta": -3,
+     "pts_in": 31,
+     "pts_out": 29,
+     "delta": 2,
      "chip": null,
-     "weeks": 3
+     "weeks": 4
     },
     {
      "event": 9,
@@ -2413,11 +2552,11 @@
       "name": "Hall",
       "cost": 5.3
      },
-     "pts_in": 0,
-     "pts_out": 7,
-     "delta": -7,
+     "pts_in": 2,
+     "pts_out": 17,
+     "delta": -15,
      "chip": null,
-     "weeks": 3
+     "weeks": 4
     },
     {
      "event": 9,
@@ -2431,11 +2570,11 @@
       "name": "M.Sangaré",
       "cost": 5.5
      },
-     "pts_in": 14,
-     "pts_out": 5,
-     "delta": 9,
+     "pts_in": 24,
+     "pts_out": 8,
+     "delta": 16,
      "chip": null,
-     "weeks": 3
+     "weeks": 4
     },
     {
      "event": 10,
@@ -2449,11 +2588,11 @@
       "name": "Cherki",
       "cost": 7.7
      },
-     "pts_in": 3,
+     "pts_in": 12,
      "pts_out": 10,
-     "delta": -7,
+     "delta": 2,
      "chip": null,
-     "weeks": 2
+     "weeks": 3
     }
    ]
   },
@@ -2475,11 +2614,11 @@
      "xi": true
     },
     {
-     "id": 31,
+     "id": 112,
      "xi": true
     },
     {
-     "id": 391,
+     "id": 68,
      "xi": true
     },
     {
@@ -2511,7 +2650,7 @@
      "xi": false
     },
     {
-     "id": 454,
+     "id": 31,
      "xi": false
     },
     {
@@ -2524,8 +2663,8 @@
     }
    ],
    "rank": 4,
-   "last_rank": 3,
-   "total": 639,
+   "last_rank": 4,
+   "total": 697,
    "gws": [
     {
      "event": 1,
@@ -2999,6 +3138,50 @@
       "name": "Kinsky",
       "pts": 7
      }
+    },
+    {
+     "event": 12,
+     "points": 58,
+     "total": 697,
+     "overall_rank": 2309826,
+     "value": 100.9,
+     "bank": 0.1,
+     "transfers": 2,
+     "hits": 0,
+     "bench": 2,
+     "chip": null,
+     "captain": "Evanilson",
+     "captain_mult": 2,
+     "captain_id": 79,
+     "pos": [
+      6,
+      9,
+      18,
+      25
+     ],
+     "xi": [
+      496,
+      115,
+      8,
+      112,
+      68,
+      426,
+      40,
+      124,
+      79,
+      166,
+      411
+     ],
+     "cmult": 2,
+     "cap": {
+      "name": "Evanilson",
+      "pts": 7
+     },
+     "best": {
+      "name": "Tavernier",
+      "pts": 10
+     },
+     "live": true
     }
    ],
    "past": [
@@ -3035,11 +3218,11 @@
       "name": "Richarlison",
       "cost": 5.9
      },
-     "pts_in": 56,
+     "pts_in": 58,
      "pts_out": 0,
-     "delta": 56,
+     "delta": 58,
      "chip": null,
-     "weeks": 9
+     "weeks": 10
     },
     {
      "event": 3,
@@ -3053,11 +3236,11 @@
       "name": "Mbeumo",
       "cost": 8.0
      },
-     "pts_in": 6,
-     "pts_out": 34,
-     "delta": -28,
+     "pts_in": 8,
+     "pts_out": 35,
+     "delta": -27,
      "chip": null,
-     "weeks": 9
+     "weeks": 10
     },
     {
      "event": 4,
@@ -3071,11 +3254,11 @@
       "name": "Mosquera",
       "cost": 5.4
      },
-     "pts_in": 53,
+     "pts_in": 54,
      "pts_out": 0,
-     "delta": 53,
+     "delta": 54,
      "chip": null,
-     "weeks": 8
+     "weeks": 9
     },
     {
      "event": 5,
@@ -3089,11 +3272,11 @@
       "name": "Szoboszlai",
       "cost": 7.0
      },
-     "pts_in": 15,
-     "pts_out": 20,
-     "delta": -5,
+     "pts_in": 28,
+     "pts_out": 30,
+     "delta": -2,
      "chip": null,
-     "weeks": 7
+     "weeks": 8
     },
     {
      "event": 6,
@@ -3108,10 +3291,10 @@
       "cost": 9.0
      },
      "pts_in": 14,
-     "pts_out": 33,
-     "delta": -19,
+     "pts_out": 35,
+     "delta": -21,
      "chip": null,
-     "weeks": 6
+     "weeks": 7
     },
     {
      "event": 7,
@@ -3125,11 +3308,11 @@
       "name": "Pedro Porro",
       "cost": 5.3
      },
-     "pts_in": 4,
+     "pts_in": 8,
      "pts_out": 18,
-     "delta": -14,
+     "delta": -10,
      "chip": null,
-     "weeks": 5
+     "weeks": 6
     },
     {
      "event": 7,
@@ -3143,11 +3326,11 @@
       "name": "Gibbs-White",
       "cost": 8.0
      },
-     "pts_in": 19,
-     "pts_out": 11,
-     "delta": 8,
+     "pts_in": 21,
+     "pts_out": 24,
+     "delta": -3,
      "chip": null,
-     "weeks": 5
+     "weeks": 6
     },
     {
      "event": 10,
@@ -3161,11 +3344,11 @@
       "name": "João Pedro",
       "cost": 7.7
      },
-     "pts_in": 13,
+     "pts_in": 15,
      "pts_out": 0,
-     "delta": 13,
+     "delta": 15,
      "chip": null,
-     "weeks": 2
+     "weeks": 3
     },
     {
      "event": 10,
@@ -3179,11 +3362,11 @@
       "name": "Calvert-Lewin",
       "cost": 6.0
      },
-     "pts_in": 15,
-     "pts_out": 11,
+     "pts_in": 22,
+     "pts_out": 18,
      "delta": 4,
      "chip": null,
-     "weeks": 2
+     "weeks": 3
     },
     {
      "event": 10,
@@ -3197,11 +3380,47 @@
       "name": "Maguire",
       "cost": 4.6
      },
-     "pts_in": 7,
-     "pts_out": 3,
-     "delta": 4,
+     "pts_in": 9,
+     "pts_out": 2,
+     "delta": 7,
      "chip": null,
-     "weeks": 2
+     "weeks": 3
+    },
+    {
+     "event": 12,
+     "in": {
+      "id": 68,
+      "name": "Tavernier",
+      "cost": 6.8
+     },
+     "out": {
+      "id": 454,
+      "name": "Elanga",
+      "cost": 6.0
+     },
+     "pts_in": 10,
+     "pts_out": 2,
+     "delta": 8,
+     "chip": null,
+     "weeks": 1
+    },
+    {
+     "event": 12,
+     "in": {
+      "id": 112,
+      "name": "Van Hecke",
+      "cost": 5.2
+     },
+     "out": {
+      "id": 391,
+      "name": "Gvardiol",
+      "cost": 5.5
+     },
+     "pts_in": 7,
+     "pts_out": 4,
+     "delta": 3,
+     "chip": null,
+     "weeks": 1
     }
    ]
   },
@@ -3211,7 +3430,7 @@
    "team": "Puli_fc",
    "squad": [
     {
-     "id": 1,
+     "id": 496,
      "xi": true
     },
     {
@@ -3223,11 +3442,7 @@
      "xi": true
     },
     {
-     "id": 334,
-     "xi": true
-    },
-    {
-     "id": 8,
+     "id": 112,
      "xi": true
     },
     {
@@ -3243,6 +3458,10 @@
      "xi": true
     },
     {
+     "id": 366,
+     "xi": true
+    },
+    {
      "id": 411,
      "xi": true
     },
@@ -3255,11 +3474,11 @@
      "xi": true
     },
     {
-     "id": 623,
+     "id": 1,
      "xi": false
     },
     {
-     "id": 388,
+     "id": 8,
      "xi": false
     },
     {
@@ -3267,13 +3486,13 @@
      "xi": false
     },
     {
-     "id": 399,
+     "id": 334,
      "xi": false
     }
    ],
    "rank": 5,
    "last_rank": 5,
-   "total": 601,
+   "total": 665,
    "gws": [
     {
      "event": 1,
@@ -3747,6 +3966,50 @@
       "name": "Tavernier",
       "pts": 8
      }
+    },
+    {
+     "event": 12,
+     "points": 64,
+     "total": 665,
+     "overall_rank": 3821583,
+     "value": 102.7,
+     "bank": 1.2,
+     "transfers": 3,
+     "hits": 0,
+     "bench": 13,
+     "chip": null,
+     "captain": "Haaland",
+     "captain_mult": 2,
+     "captain_id": 411,
+     "pos": [
+      6,
+      10,
+      21,
+      27
+     ],
+     "xi": [
+      496,
+      115,
+      31,
+      112,
+      124,
+      40,
+      68,
+      366,
+      411,
+      166,
+      79
+     ],
+     "cmult": 2,
+     "cap": {
+      "name": "Haaland",
+      "pts": 9
+     },
+     "best": {
+      "name": "Tavernier",
+      "pts": 10
+     },
+     "live": true
     }
    ],
    "past": [
@@ -3778,10 +4041,10 @@
       "cost": 7.5
      },
      "pts_in": 36,
-     "pts_out": 11,
-     "delta": 25,
+     "pts_out": 12,
+     "delta": 24,
      "chip": null,
-     "weeks": 10
+     "weeks": 11
     },
     {
      "event": 3,
@@ -3795,11 +4058,11 @@
       "name": "Mbeumo",
       "cost": 8.0
      },
-     "pts_in": 19,
-     "pts_out": 34,
-     "delta": -15,
+     "pts_in": 32,
+     "pts_out": 35,
+     "delta": -3,
      "chip": null,
-     "weeks": 9
+     "weeks": 10
     },
     {
      "event": 3,
@@ -3813,11 +4076,11 @@
       "name": "Semenyo",
       "cost": 8.5
      },
-     "pts_in": 22,
+     "pts_in": 26,
      "pts_out": 30,
-     "delta": -8,
+     "delta": -4,
      "chip": null,
-     "weeks": 9
+     "weeks": 10
     },
     {
      "event": 4,
@@ -3831,11 +4094,11 @@
       "name": "Roefs",
       "cost": 5.0
      },
-     "pts_in": 29,
-     "pts_out": 35,
-     "delta": -6,
+     "pts_in": 31,
+     "pts_out": 36,
+     "delta": -5,
      "chip": null,
-     "weeks": 8
+     "weeks": 9
     },
     {
      "event": 4,
@@ -3849,11 +4112,11 @@
       "name": "Gibbs-White",
       "cost": 7.9
      },
-     "pts_in": 38,
-     "pts_out": 23,
-     "delta": 15,
+     "pts_in": 40,
+     "pts_out": 36,
+     "delta": 4,
      "chip": null,
-     "weeks": 8
+     "weeks": 9
     },
     {
      "event": 4,
@@ -3867,11 +4130,11 @@
       "name": "Senesi",
       "cost": 5.9
      },
-     "pts_in": 53,
+     "pts_in": 54,
      "pts_out": 10,
-     "delta": 43,
+     "delta": 44,
      "chip": null,
-     "weeks": 8
+     "weeks": 9
     },
     {
      "event": 5,
@@ -3889,7 +4152,7 @@
      "pts_out": 14,
      "delta": -8,
      "chip": null,
-     "weeks": 7
+     "weeks": 8
     },
     {
      "event": 5,
@@ -3904,10 +4167,10 @@
       "cost": 4.5
      },
      "pts_in": 29,
-     "pts_out": 14,
-     "delta": 15,
+     "pts_out": 27,
+     "delta": 2,
      "chip": null,
-     "weeks": 7
+     "weeks": 8
     },
     {
      "event": 5,
@@ -3921,11 +4184,11 @@
       "name": "Hughes",
       "cost": 4.5
      },
-     "pts_in": 28,
+     "pts_in": 31,
      "pts_out": 2,
-     "delta": 26,
+     "delta": 29,
      "chip": null,
-     "weeks": 7
+     "weeks": 8
     },
     {
      "event": 8,
@@ -3939,11 +4202,11 @@
       "name": "Belloumi",
       "cost": 5.1
      },
-     "pts_in": 12,
-     "pts_out": 16,
-     "delta": -4,
+     "pts_in": 14,
+     "pts_out": 19,
+     "delta": -5,
      "chip": "wildcard",
-     "weeks": 4
+     "weeks": 5
     },
     {
      "event": 8,
@@ -3958,10 +4221,10 @@
       "cost": 5.5
      },
      "pts_in": 0,
-     "pts_out": 12,
-     "delta": -12,
+     "pts_out": 14,
+     "delta": -14,
      "chip": "wildcard",
-     "weeks": 4
+     "weeks": 5
     },
     {
      "event": 8,
@@ -3975,11 +4238,11 @@
       "name": "Pedro Porro",
       "cost": 5.3
      },
-     "pts_in": 17,
+     "pts_in": 19,
      "pts_out": 18,
-     "delta": -1,
+     "delta": 1,
      "chip": "wildcard",
-     "weeks": 4
+     "weeks": 5
     },
     {
      "event": 8,
@@ -3993,11 +4256,11 @@
       "name": "Shaw",
       "cost": 4.3
      },
-     "pts_in": 24,
+     "pts_in": 32,
      "pts_out": 0,
-     "delta": 24,
+     "delta": 32,
      "chip": "wildcard",
-     "weeks": 4
+     "weeks": 5
     },
     {
      "event": 8,
@@ -4011,11 +4274,11 @@
       "name": "Kusi-Asare",
       "cost": 4.4
      },
-     "pts_in": 15,
+     "pts_in": 22,
      "pts_out": 0,
-     "delta": 15,
+     "delta": 22,
      "chip": "wildcard",
-     "weeks": 4
+     "weeks": 5
     },
     {
      "event": 8,
@@ -4033,7 +4296,7 @@
      "pts_out": 3,
      "delta": -3,
      "chip": "wildcard",
-     "weeks": 4
+     "weeks": 5
     },
     {
      "event": 8,
@@ -4047,11 +4310,11 @@
       "name": "B.Fernandes",
       "cost": 11.8
      },
-     "pts_in": 22,
-     "pts_out": 14,
-     "delta": 8,
+     "pts_in": 25,
+     "pts_out": 18,
+     "delta": 7,
      "chip": "wildcard",
-     "weeks": 4
+     "weeks": 5
     },
     {
      "event": 8,
@@ -4065,11 +4328,11 @@
       "name": "Szoboszlai",
       "cost": 6.8
      },
-     "pts_in": 16,
-     "pts_out": 17,
-     "delta": -1,
+     "pts_in": 18,
+     "pts_out": 27,
+     "delta": -9,
      "chip": "wildcard",
-     "weeks": 4
+     "weeks": 5
     },
     {
      "event": 8,
@@ -4083,11 +4346,11 @@
       "name": "Palmer",
       "cost": 4.0
      },
-     "pts_in": 19,
+     "pts_in": 21,
      "pts_out": 0,
-     "delta": 19,
+     "delta": 21,
      "chip": "wildcard",
-     "weeks": 4
+     "weeks": 5
     },
     {
      "event": 9,
@@ -4101,11 +4364,11 @@
       "name": "Iwobi",
       "cost": 5.4
      },
-     "pts_in": 14,
-     "pts_out": 9,
-     "delta": 5,
+     "pts_in": 24,
+     "pts_out": 11,
+     "delta": 13,
      "chip": null,
-     "weeks": 3
+     "weeks": 4
     },
     {
      "event": 9,
@@ -4119,11 +4382,11 @@
       "name": "João Pedro",
       "cost": 7.8
      },
-     "pts_in": 22,
+     "pts_in": 24,
      "pts_out": 0,
-     "delta": 22,
+     "delta": 24,
      "chip": null,
-     "weeks": 3
+     "weeks": 4
     },
     {
      "event": 10,
@@ -4137,11 +4400,65 @@
       "name": "Calvert-Lewin",
       "cost": 6.0
      },
-     "pts_in": 15,
-     "pts_out": 11,
+     "pts_in": 22,
+     "pts_out": 18,
      "delta": 4,
      "chip": null,
-     "weeks": 2
+     "weeks": 3
+    },
+    {
+     "event": 12,
+     "in": {
+      "id": 366,
+      "name": "Wirtz",
+      "cost": 7.4
+     },
+     "out": {
+      "id": 399,
+      "name": "Cherki",
+      "cost": 7.8
+     },
+     "pts_in": 7,
+     "pts_out": 0,
+     "delta": 7,
+     "chip": null,
+     "weeks": 1
+    },
+    {
+     "event": 12,
+     "in": {
+      "id": 112,
+      "name": "Van Hecke",
+      "cost": 5.2
+     },
+     "out": {
+      "id": 388,
+      "name": "Guéhi",
+      "cost": 5.9
+     },
+     "pts_in": 7,
+     "pts_out": 2,
+     "delta": 5,
+     "chip": null,
+     "weeks": 1
+    },
+    {
+     "event": 12,
+     "in": {
+      "id": 496,
+      "name": "Kinsky",
+      "cost": 4.4
+     },
+     "out": {
+      "id": 623,
+      "name": "Bentley",
+      "cost": 4.0
+     },
+     "pts_in": 6,
+     "pts_out": 0,
+     "delta": 6,
+     "chip": null,
+     "weeks": 1
     }
    ]
   },
@@ -4159,11 +4476,11 @@
      "xi": true
     },
     {
-     "id": 330,
+     "id": 115,
      "xi": true
     },
     {
-     "id": 115,
+     "id": 330,
      "xi": true
     },
     {
@@ -4179,11 +4496,11 @@
      "xi": true
     },
     {
-     "id": 399,
+     "id": 453,
      "xi": true
     },
     {
-     "id": 453,
+     "id": 464,
      "xi": true
     },
     {
@@ -4203,7 +4520,7 @@
      "xi": false
     },
     {
-     "id": 464,
+     "id": 399,
      "xi": false
     },
     {
@@ -4213,7 +4530,7 @@
    ],
    "rank": 6,
    "last_rank": 6,
-   "total": 560,
+   "total": 612,
    "gws": [
     {
      "event": 1,
@@ -4687,6 +5004,50 @@
       "name": "Tavernier",
       "pts": 8
      }
+    },
+    {
+     "event": 12,
+     "points": 52,
+     "total": 612,
+     "overall_rank": 6375339,
+     "value": 99.8,
+     "bank": 0.6,
+     "transfers": 0,
+     "hits": 0,
+     "bench": 0,
+     "chip": null,
+     "captain": "Haaland",
+     "captain_mult": 2,
+     "captain_id": 411,
+     "pos": [
+      2,
+      8,
+      22,
+      20
+     ],
+     "xi": [
+      1,
+      31,
+      115,
+      330,
+      68,
+      427,
+      40,
+      453,
+      464,
+      411,
+      166
+     ],
+     "cmult": 2,
+     "cap": {
+      "name": "Haaland",
+      "pts": 9
+     },
+     "best": {
+      "name": "Tavernier",
+      "pts": 10
+     },
+     "live": true
     }
    ],
    "past": [
@@ -4721,7 +5082,7 @@
      "pts_out": 0,
      "delta": 27,
      "chip": null,
-     "weeks": 9
+     "weeks": 10
     },
     {
      "event": 4,
@@ -4736,10 +5097,10 @@
       "cost": 5.9
      },
      "pts_in": 0,
-     "pts_out": 7,
-     "delta": -7,
+     "pts_out": 8,
+     "delta": -8,
      "chip": null,
-     "weeks": 8
+     "weeks": 9
     },
     {
      "event": 4,
@@ -4754,10 +5115,10 @@
       "cost": 6.3
      },
      "pts_in": 30,
-     "pts_out": 17,
-     "delta": 13,
+     "pts_out": 21,
+     "delta": 9,
      "chip": null,
-     "weeks": 8
+     "weeks": 9
     },
     {
      "event": 5,
@@ -4775,7 +5136,7 @@
      "pts_out": 14,
      "delta": -6,
      "chip": null,
-     "weeks": 7
+     "weeks": 8
     },
     {
      "event": 6,
@@ -4789,11 +5150,11 @@
       "name": "Muñoz",
       "cost": 5.4
      },
-     "pts_in": 20,
-     "pts_out": 12,
-     "delta": 8,
+     "pts_in": 25,
+     "pts_out": 16,
+     "delta": 9,
      "chip": null,
-     "weeks": 6
+     "weeks": 7
     },
     {
      "event": 11,
@@ -4807,11 +5168,11 @@
       "name": "Mendy",
       "cost": 4.0
      },
-     "pts_in": 1,
+     "pts_in": 3,
      "pts_out": 5,
-     "delta": -4,
+     "delta": -2,
      "chip": null,
-     "weeks": 1
+     "weeks": 2
     },
     {
      "event": 11,
@@ -4825,11 +5186,11 @@
       "name": "Kusi-Asare",
       "cost": 4.3
      },
-     "pts_in": 2,
+     "pts_in": 4,
      "pts_out": 0,
-     "delta": 2,
+     "delta": 4,
      "chip": null,
-     "weeks": 1
+     "weeks": 2
     },
     {
      "event": 11,
@@ -4843,11 +5204,11 @@
       "name": "Cunha",
       "cost": 7.8
      },
-     "pts_in": 8,
-     "pts_out": 1,
-     "delta": 7,
+     "pts_in": 18,
+     "pts_out": 2,
+     "delta": 16,
      "chip": null,
-     "weeks": 1
+     "weeks": 2
     },
     {
      "event": 11,
@@ -4861,11 +5222,11 @@
       "name": "Virgil",
       "cost": 6.4
      },
-     "pts_in": 1,
-     "pts_out": 6,
-     "delta": -5,
+     "pts_in": 2,
+     "pts_out": 10,
+     "delta": -8,
      "chip": null,
-     "weeks": 1
+     "weeks": 2
     }
    ]
   },
@@ -4891,7 +5252,7 @@
      "xi": true
     },
     {
-     "id": 399,
+     "id": 142,
      "xi": true
     },
     {
@@ -4927,7 +5288,7 @@
      "xi": false
     },
     {
-     "id": 142,
+     "id": 399,
      "xi": false
     },
     {
@@ -4937,7 +5298,7 @@
    ],
    "rank": 7,
    "last_rank": 7,
-   "total": 483,
+   "total": 512,
    "gws": [
     {
      "event": 1,
@@ -5411,6 +5772,50 @@
       "name": "Senesi",
       "pts": 8
      }
+    },
+    {
+     "event": 12,
+     "points": 29,
+     "total": 512,
+     "overall_rank": 9374426,
+     "value": 99.2,
+     "bank": 0.0,
+     "transfers": 0,
+     "hits": 0,
+     "bench": 0,
+     "chip": null,
+     "captain": "João Pedro",
+     "captain_mult": 1,
+     "captain_id": 165,
+     "pos": [
+      4,
+      5,
+      20,
+      0
+     ],
+     "xi": [
+      1,
+      387,
+      356,
+      498,
+      142,
+      426,
+      377,
+      480,
+      40,
+      165,
+      55
+     ],
+     "cmult": 2,
+     "cap": {
+      "name": "Raya",
+      "pts": 2
+     },
+     "best": {
+      "name": "Gibbs-White",
+      "pts": 13
+     },
+     "live": true
     }
    ],
    "past": [],
@@ -5427,7 +5832,7 @@
      "xi": true
     },
     {
-     "id": 4,
+     "id": 31,
      "xi": true
     },
     {
@@ -5435,7 +5840,11 @@
      "xi": true
     },
     {
-     "id": 31,
+     "id": 112,
+     "xi": true
+    },
+    {
+     "id": 4,
      "xi": true
     },
     {
@@ -5443,7 +5852,7 @@
      "xi": true
     },
     {
-     "id": 156,
+     "id": 124,
      "xi": true
     },
     {
@@ -5451,15 +5860,11 @@
      "xi": true
     },
     {
-     "id": 124,
+     "id": 138,
      "xi": true
     },
     {
-     "id": 399,
-     "xi": true
-    },
-    {
-     "id": 411,
+     "id": 379,
      "xi": true
     },
     {
@@ -5471,7 +5876,7 @@
      "xi": false
     },
     {
-     "id": 138,
+     "id": 399,
      "xi": false
     },
     {
@@ -5479,13 +5884,13 @@
      "xi": false
     },
     {
-     "id": 305,
+     "id": 156,
      "xi": false
     }
    ],
    "rank": 8,
    "last_rank": 8,
-   "total": 463,
+   "total": 497,
    "gws": [
     {
      "event": 1,
@@ -5959,6 +6364,50 @@
       "name": "Tavernier",
       "pts": 8
      }
+    },
+    {
+     "event": 12,
+     "points": 38,
+     "total": 497,
+     "overall_rank": 9639603,
+     "value": 102.5,
+     "bank": 7.1,
+     "transfers": 2,
+     "hits": 4,
+     "bench": 10,
+     "chip": null,
+     "captain": "Isak",
+     "captain_mult": 2,
+     "captain_id": 379,
+     "pos": [
+      2,
+      11,
+      14,
+      11
+     ],
+     "xi": [
+      1,
+      31,
+      115,
+      112,
+      4,
+      68,
+      124,
+      40,
+      138,
+      379,
+      79
+     ],
+     "cmult": 2,
+     "cap": {
+      "name": "Isak",
+      "pts": 2
+     },
+     "best": {
+      "name": "Tavernier",
+      "pts": 10
+     },
+     "live": true
     }
    ],
    "past": [
@@ -6000,11 +6449,11 @@
       "name": "Hinshelwood",
       "cost": 6.0
      },
-     "pts_in": 45,
+     "pts_in": 48,
      "pts_out": 10,
-     "delta": 35,
+     "delta": 38,
      "chip": "freehit",
-     "weeks": 10
+     "weeks": 11
     },
     {
      "event": 2,
@@ -6018,11 +6467,11 @@
       "name": "Lewis-Potter",
       "cost": 5.5
      },
-     "pts_in": 49,
-     "pts_out": 45,
-     "delta": 4,
+     "pts_in": 51,
+     "pts_out": 48,
+     "delta": 3,
      "chip": "freehit",
-     "weeks": 10
+     "weeks": 11
     },
     {
      "event": 2,
@@ -6036,11 +6485,11 @@
       "name": "Verbruggen",
       "cost": 4.5
      },
-     "pts_in": 49,
-     "pts_out": 53,
-     "delta": -4,
+     "pts_in": 50,
+     "pts_out": 55,
+     "delta": -5,
      "chip": "freehit",
-     "weeks": 10
+     "weeks": 11
     },
     {
      "event": 2,
@@ -6054,11 +6503,11 @@
       "name": "Kinsky",
       "cost": 4.5
      },
-     "pts_in": 47,
-     "pts_out": 45,
-     "delta": 2,
+     "pts_in": 54,
+     "pts_out": 51,
+     "delta": 3,
      "chip": "freehit",
-     "weeks": 10
+     "weeks": 11
     },
     {
      "event": 2,
@@ -6072,11 +6521,11 @@
       "name": "Gabriel",
       "cost": 8.0
      },
-     "pts_in": 29,
-     "pts_out": 62,
-     "delta": -33,
+     "pts_in": 31,
+     "pts_out": 63,
+     "delta": -32,
      "chip": "freehit",
-     "weeks": 10
+     "weeks": 11
     },
     {
      "event": 2,
@@ -6091,10 +6540,10 @@
       "cost": 5.0
      },
      "pts_in": 24,
-     "pts_out": 62,
-     "delta": -38,
+     "pts_out": 69,
+     "delta": -45,
      "chip": "freehit",
-     "weeks": 10
+     "weeks": 11
     },
     {
      "event": 2,
@@ -6108,11 +6557,11 @@
       "name": "Thomas",
       "cost": 4.0
      },
-     "pts_in": 59,
-     "pts_out": 32,
-     "delta": 27,
+     "pts_in": 61,
+     "pts_out": 33,
+     "delta": 28,
      "chip": "freehit",
-     "weeks": 10
+     "weeks": 11
     },
     {
      "event": 2,
@@ -6127,10 +6576,10 @@
       "cost": 4.0
      },
      "pts_in": 31,
-     "pts_out": 20,
-     "delta": 11,
+     "pts_out": 21,
+     "delta": 10,
      "chip": "freehit",
-     "weeks": 10
+     "weeks": 11
     },
     {
      "event": 2,
@@ -6148,7 +6597,7 @@
      "pts_out": 35,
      "delta": -25,
      "chip": "freehit",
-     "weeks": 10
+     "weeks": 11
     },
     {
      "event": 2,
@@ -6162,11 +6611,11 @@
       "name": "Tonali",
       "cost": 5.5
      },
-     "pts_in": 19,
-     "pts_out": 32,
+     "pts_in": 22,
+     "pts_out": 35,
      "delta": -13,
      "chip": "freehit",
-     "weeks": 10
+     "weeks": 11
     },
     {
      "event": 2,
@@ -6180,11 +6629,11 @@
       "name": "B.Fernandes",
       "cost": 12.0
      },
-     "pts_in": 36,
-     "pts_out": 45,
-     "delta": -9,
+     "pts_in": 38,
+     "pts_out": 49,
+     "delta": -11,
      "chip": "freehit",
-     "weeks": 10
+     "weeks": 11
     },
     {
      "event": 2,
@@ -6199,10 +6648,10 @@
       "cost": 15.5
      },
      "pts_in": 36,
-     "pts_out": 70,
-     "delta": -34,
+     "pts_out": 79,
+     "delta": -43,
      "chip": "freehit",
-     "weeks": 10
+     "weeks": 11
     },
     {
      "event": 2,
@@ -6216,11 +6665,11 @@
       "name": "Walle Egeli",
       "cost": 4.5
      },
-     "pts_in": 26,
+     "pts_in": 31,
      "pts_out": 1,
-     "delta": 25,
+     "delta": 30,
      "chip": "freehit",
-     "weeks": 10
+     "weeks": 11
     },
     {
      "event": 2,
@@ -6234,11 +6683,11 @@
       "name": "Beto",
       "cost": 5.5
      },
-     "pts_in": 49,
+     "pts_in": 51,
      "pts_out": 1,
-     "delta": 48,
+     "delta": 50,
      "chip": "freehit",
-     "weeks": 10
+     "weeks": 11
     },
     {
      "event": 2,
@@ -6252,11 +6701,11 @@
       "name": "Groß",
       "cost": 5.5
      },
-     "pts_in": 45,
-     "pts_out": 72,
-     "delta": -27,
+     "pts_in": 48,
+     "pts_out": 74,
+     "delta": -26,
      "chip": "freehit",
-     "weeks": 10
+     "weeks": 11
     },
     {
      "event": 2,
@@ -6270,11 +6719,11 @@
       "name": "N.Williams",
       "cost": 5.0
      },
-     "pts_in": 27,
-     "pts_out": 33,
-     "delta": -6,
+     "pts_in": 36,
+     "pts_out": 34,
+     "delta": 2,
      "chip": "freehit",
-     "weeks": 10
+     "weeks": 11
     },
     {
      "event": 2,
@@ -6289,10 +6738,10 @@
       "cost": 8.0
      },
      "pts_in": 28,
-     "pts_out": 39,
-     "delta": -11,
+     "pts_out": 52,
+     "delta": -24,
      "chip": "freehit",
-     "weeks": 10
+     "weeks": 11
     },
     {
      "event": 3,
@@ -6306,11 +6755,11 @@
       "name": "Egan",
       "cost": 4.0
      },
-     "pts_in": 27,
+     "pts_in": 30,
      "pts_out": 21,
-     "delta": 6,
+     "delta": 9,
      "chip": "wildcard",
-     "weeks": 9
+     "weeks": 10
     },
     {
      "event": 3,
@@ -6325,10 +6774,10 @@
       "cost": 4.5
      },
      "pts_in": 0,
-     "pts_out": 53,
-     "delta": -53,
+     "pts_out": 55,
+     "delta": -55,
      "chip": "wildcard",
-     "weeks": 9
+     "weeks": 10
     },
     {
      "event": 3,
@@ -6342,11 +6791,11 @@
       "name": "Hall",
       "cost": 5.1
      },
-     "pts_in": 21,
-     "pts_out": 33,
-     "delta": -12,
+     "pts_in": 30,
+     "pts_out": 43,
+     "delta": -13,
      "chip": "wildcard",
-     "weeks": 9
+     "weeks": 10
     },
     {
      "event": 3,
@@ -6364,7 +6813,7 @@
      "pts_out": 24,
      "delta": -4,
      "chip": "wildcard",
-     "weeks": 9
+     "weeks": 10
     },
     {
      "event": 3,
@@ -6378,11 +6827,11 @@
       "name": "Calafiori",
       "cost": 5.6
      },
-     "pts_in": 24,
+     "pts_in": 25,
      "pts_out": 38,
-     "delta": -14,
+     "delta": -13,
      "chip": "wildcard",
-     "weeks": 9
+     "weeks": 10
     },
     {
      "event": 3,
@@ -6396,11 +6845,11 @@
       "name": "M.Sangaré",
       "cost": 5.7
      },
-     "pts_in": 22,
-     "pts_out": 15,
-     "delta": 7,
+     "pts_in": 26,
+     "pts_out": 18,
+     "delta": 8,
      "chip": "wildcard",
-     "weeks": 9
+     "weeks": 10
     },
     {
      "event": 3,
@@ -6418,7 +6867,7 @@
      "pts_out": 11,
      "delta": -10,
      "chip": "wildcard",
-     "weeks": 9
+     "weeks": 10
     },
     {
      "event": 3,
@@ -6432,11 +6881,11 @@
       "name": "Kinsky",
       "cost": 4.5
      },
-     "pts_in": 39,
-     "pts_out": 44,
-     "delta": -5,
+     "pts_in": 40,
+     "pts_out": 50,
+     "delta": -10,
      "chip": "wildcard",
-     "weeks": 9
+     "weeks": 10
     },
     {
      "event": 3,
@@ -6450,11 +6899,11 @@
       "name": "B.Fernandes",
       "cost": 12.0
      },
-     "pts_in": 15,
-     "pts_out": 22,
-     "delta": -7,
+     "pts_in": 18,
+     "pts_out": 26,
+     "delta": -8,
      "chip": "wildcard",
-     "weeks": 9
+     "weeks": 10
     },
     {
      "event": 3,
@@ -6469,10 +6918,10 @@
       "cost": 5.5
      },
      "pts_in": 16,
-     "pts_out": 59,
-     "delta": -43,
+     "pts_out": 61,
+     "delta": -45,
      "chip": "wildcard",
-     "weeks": 9
+     "weeks": 10
     },
     {
      "event": 3,
@@ -6486,11 +6935,11 @@
       "name": "Thomas",
       "cost": 4.0
      },
-     "pts_in": 33,
-     "pts_out": 24,
-     "delta": 9,
+     "pts_in": 43,
+     "pts_out": 25,
+     "delta": 18,
      "chip": "wildcard",
-     "weeks": 9
+     "weeks": 10
     },
     {
      "event": 3,
@@ -6505,10 +6954,10 @@
       "cost": 4.0
      },
      "pts_in": 21,
-     "pts_out": 18,
-     "delta": 3,
+     "pts_out": 19,
+     "delta": 2,
      "chip": "wildcard",
-     "weeks": 9
+     "weeks": 10
     },
     {
      "event": 3,
@@ -6523,10 +6972,10 @@
       "cost": 5.0
      },
      "pts_in": 24,
-     "pts_out": 27,
-     "delta": -3,
+     "pts_out": 28,
+     "delta": -4,
      "chip": "wildcard",
-     "weeks": 9
+     "weeks": 10
     },
     {
      "event": 3,
@@ -6540,11 +6989,11 @@
       "name": "Van Hecke",
       "cost": 5.0
      },
-     "pts_in": 28,
-     "pts_out": 61,
-     "delta": -33,
+     "pts_in": 31,
+     "pts_out": 68,
+     "delta": -37,
      "chip": "wildcard",
-     "weeks": 9
+     "weeks": 10
     },
     {
      "event": 3,
@@ -6559,10 +7008,10 @@
       "cost": 8.0
      },
      "pts_in": 38,
-     "pts_out": 54,
-     "delta": -16,
+     "pts_out": 55,
+     "delta": -17,
      "chip": "wildcard",
-     "weeks": 9
+     "weeks": 10
     },
     {
      "event": 3,
@@ -6577,10 +7026,10 @@
       "cost": 7.9
      },
      "pts_in": 17,
-     "pts_out": 26,
-     "delta": -9,
+     "pts_out": 39,
+     "delta": -22,
      "chip": "wildcard",
-     "weeks": 9
+     "weeks": 10
     },
     {
      "event": 3,
@@ -6594,11 +7043,11 @@
       "name": "Semenyo",
       "cost": 8.5
      },
-     "pts_in": 29,
+     "pts_in": 31,
      "pts_out": 30,
-     "delta": -1,
+     "delta": 1,
      "chip": "wildcard",
-     "weeks": 9
+     "weeks": 10
     },
     {
      "event": 3,
@@ -6613,10 +7062,10 @@
       "cost": 5.4
      },
      "pts_in": 33,
-     "pts_out": 30,
-     "delta": 3,
+     "pts_out": 33,
+     "delta": 0,
      "chip": "wildcard",
-     "weeks": 9
+     "weeks": 10
     },
     {
      "event": 3,
@@ -6634,7 +7083,7 @@
      "pts_out": 1,
      "delta": 10,
      "chip": "wildcard",
-     "weeks": 9
+     "weeks": 10
     },
     {
      "event": 3,
@@ -6652,7 +7101,7 @@
      "pts_out": 0,
      "delta": 27,
      "chip": "wildcard",
-     "weeks": 9
+     "weeks": 10
     },
     {
      "event": 4,
@@ -6666,11 +7115,11 @@
       "name": "João Pedro",
       "cost": 7.7
      },
-     "pts_in": 43,
+     "pts_in": 45,
      "pts_out": 26,
-     "delta": 17,
+     "delta": 19,
      "chip": null,
-     "weeks": 8
+     "weeks": 9
     },
     {
      "event": 4,
@@ -6685,10 +7134,10 @@
       "cost": 12.0
      },
      "pts_in": 12,
-     "pts_out": 20,
-     "delta": -8,
+     "pts_out": 24,
+     "delta": -12,
      "chip": null,
-     "weeks": 8
+     "weeks": 9
     },
     {
      "event": 5,
@@ -6702,11 +7151,11 @@
       "name": "Tzolakis",
       "cost": 4.5
      },
-     "pts_in": 32,
-     "pts_out": 31,
-     "delta": 1,
+     "pts_in": 34,
+     "pts_out": 32,
+     "delta": 2,
      "chip": null,
-     "weeks": 7
+     "weeks": 8
     },
     {
      "event": 5,
@@ -6721,10 +7170,10 @@
       "cost": 9.0
      },
      "pts_in": 14,
-     "pts_out": 41,
-     "delta": -27,
+     "pts_out": 43,
+     "delta": -29,
      "chip": null,
-     "weeks": 7
+     "weeks": 8
     },
     {
      "event": 5,
@@ -6738,11 +7187,11 @@
       "name": "Yalcouyé",
       "cost": 4.5
      },
-     "pts_in": 30,
+     "pts_in": 32,
      "pts_out": 6,
-     "delta": 24,
+     "delta": 26,
      "chip": null,
-     "weeks": 7
+     "weeks": 8
     },
     {
      "event": 6,
@@ -6760,7 +7209,7 @@
      "pts_out": 14,
      "delta": 6,
      "chip": null,
-     "weeks": 6
+     "weeks": 7
     },
     {
      "event": 6,
@@ -6774,11 +7223,11 @@
       "name": "Palmer",
       "cost": 9.6
      },
-     "pts_in": 27,
-     "pts_out": 21,
+     "pts_in": 29,
+     "pts_out": 23,
      "delta": 6,
      "chip": null,
-     "weeks": 6
+     "weeks": 7
     },
     {
      "event": 7,
@@ -6796,7 +7245,7 @@
      "pts_out": 0,
      "delta": 2,
      "chip": null,
-     "weeks": 5
+     "weeks": 6
     },
     {
      "event": 8,
@@ -6810,11 +7259,11 @@
       "name": "Gakpo",
       "cost": 7.1
      },
-     "pts_in": 8,
+     "pts_in": 17,
      "pts_out": 8,
-     "delta": 0,
+     "delta": 9,
      "chip": null,
-     "weeks": 4
+     "weeks": 5
     },
     {
      "event": 9,
@@ -6828,11 +7277,11 @@
       "name": "Saka",
       "cost": 9.5
      },
-     "pts_in": 14,
+     "pts_in": 24,
      "pts_out": 0,
-     "delta": 14,
+     "delta": 24,
      "chip": null,
-     "weeks": 3
+     "weeks": 4
     },
     {
      "event": 10,
@@ -6846,11 +7295,11 @@
       "name": "Giles",
       "cost": 4.0
      },
-     "pts_in": 7,
+     "pts_in": 9,
      "pts_out": 2,
-     "delta": 5,
+     "delta": 7,
      "chip": null,
-     "weeks": 2
+     "weeks": 3
     },
     {
      "event": 10,
@@ -6864,11 +7313,11 @@
       "name": "João Pedro",
       "cost": 7.7
      },
-     "pts_in": 15,
+     "pts_in": 22,
      "pts_out": 0,
-     "delta": 15,
+     "delta": 22,
      "chip": null,
-     "weeks": 2
+     "weeks": 3
     },
     {
      "event": 11,
@@ -6882,11 +7331,11 @@
       "name": "O'Shea",
       "cost": 4.0
      },
-     "pts_in": 1,
-     "pts_out": 3,
-     "delta": -2,
+     "pts_in": 2,
+     "pts_out": 6,
+     "delta": -4,
      "chip": null,
-     "weeks": 1
+     "weeks": 2
     },
     {
      "event": 11,
@@ -6900,9 +7349,45 @@
       "name": "Ajayi",
       "cost": 4.1
      },
-     "pts_in": 1,
-     "pts_out": 6,
-     "delta": -5,
+     "pts_in": 2,
+     "pts_out": 9,
+     "delta": -7,
+     "chip": null,
+     "weeks": 2
+    },
+    {
+     "event": 12,
+     "in": {
+      "id": 379,
+      "name": "Isak",
+      "cost": 9.3
+     },
+     "out": {
+      "id": 411,
+      "name": "Haaland",
+      "cost": 15.6
+     },
+     "pts_in": 2,
+     "pts_out": 9,
+     "delta": -7,
+     "chip": null,
+     "weeks": 1
+    },
+    {
+     "event": 12,
+     "in": {
+      "id": 112,
+      "name": "Van Hecke",
+      "cost": 5.2
+     },
+     "out": {
+      "id": 305,
+      "name": "Davis",
+      "cost": 4.0
+     },
+     "pts_in": 7,
+     "pts_out": 9,
+     "delta": -2,
      "chip": null,
      "weeks": 1
     }
@@ -6911,52 +7396,32 @@
  ],
  "news": [
   {
-   "name": "Raya",
-   "team": "ARS",
-   "pos": "GK",
-   "status": "d",
-   "chance": 50,
-   "news": "Shoulder injury - 50% chance of playing",
-   "added": "2026-11-21T19:00:05.753960Z",
+   "name": "Maguire",
+   "team": "MUN",
+   "pos": "DEF",
+   "status": "s",
+   "chance": 0,
+   "news": "Suspended until 5 Dec",
+   "added": "2026-11-28T21:00:05.849057Z",
    "owners": [
     {
-     "entry": 7587350,
-     "xi": true
-    },
-    {
-     "entry": 4762060,
-     "xi": true
-    },
-    {
-     "entry": 6341322,
-     "xi": true
-    },
-    {
-     "entry": 7628837,
-     "xi": true
-    },
-    {
-     "entry": 7693414,
-     "xi": true
-    },
-    {
-     "entry": 7592803,
-     "xi": true
+     "entry": 7598024,
+     "xi": false
     }
    ]
   },
   {
-   "name": "Davis",
-   "team": "IPS",
+   "name": "Bogle",
+   "team": "LEE",
    "pos": "DEF",
-   "status": "d",
-   "chance": 75,
-   "news": "Calf injury - 75% chance of playing",
-   "added": "2026-11-21T17:00:05.582448Z",
+   "status": "s",
+   "chance": 0,
+   "news": "Suspended until 5 Dec",
+   "added": "2026-11-28T16:30:05.673310Z",
    "owners": [
     {
-     "entry": 7592803,
-     "xi": false
+     "entry": 7628837,
+     "xi": true
     }
    ]
   },
@@ -7005,7 +7470,7 @@
    "owners": [
     {
      "entry": 7693414,
-     "xi": false
+     "xi": true
     }
    ]
   },
@@ -7041,140 +7506,28 @@
   }
  ],
  "players": {
-  "1": {
-   "name": "Raya",
-   "team": "ARS",
+  "496": {
+   "name": "Kinsky",
+   "team": "TOT",
    "pos": "GK",
-   "price": 6.3,
-   "selected": 45.7,
-   "points": 61
-  },
-  "4": {
-   "name": "Gabriel",
-   "team": "ARS",
-   "pos": "DEF",
-   "price": 8.1,
-   "selected": 26.8,
-   "points": 67
-  },
-  "566": {
-   "name": "Silva",
-   "team": "BOU",
-   "pos": "DEF",
-   "price": 5.1,
-   "selected": 4.1,
-   "points": 48
+   "price": 4.5,
+   "selected": 17.4,
+   "points": 53
   },
   "31": {
    "name": "Konsa",
    "team": "ARS",
    "pos": "DEF",
    "price": 4.9,
-   "selected": 25.4,
-   "points": 58
-  },
-  "115": {
-   "name": "De Cuyper",
-   "team": "BHA",
-   "pos": "DEF",
-   "price": 5.5,
-   "selected": 50.1,
-   "points": 76
-  },
-  "68": {
-   "name": "Tavernier",
-   "team": "BOU",
-   "pos": "MID",
-   "price": 6.8,
-   "selected": 33.5,
-   "points": 66
-  },
-  "124": {
-   "name": "Groß",
-   "team": "BHA",
-   "pos": "MID",
-   "price": 6.3,
-   "selected": 49.5,
-   "points": 74
-  },
-  "40": {
-   "name": "Rogers",
-   "team": "CHE",
-   "pos": "MID",
-   "price": 8.3,
-   "selected": 54.6,
-   "points": 57
-  },
-  "79": {
-   "name": "Evanilson",
-   "team": "BOU",
-   "pos": "FWD",
-   "price": 6.6,
-   "selected": 27.4,
-   "points": 67
-  },
-  "411": {
-   "name": "Haaland",
-   "team": "MCI",
-   "pos": "FWD",
-   "price": 15.8,
-   "selected": 77.7,
-   "points": 72
-  },
-  "166": {
-   "name": "N.Jackson",
-   "team": "AVL",
-   "pos": "FWD",
-   "price": 7.3,
-   "selected": 36.5,
-   "points": 56
-  },
-  "497": {
-   "name": "Dubravka",
-   "team": "TOT",
-   "pos": "GK",
-   "price": 3.9,
-   "selected": 14.7,
-   "points": 0
-  },
-  "53": {
-   "name": "Manzambi",
-   "team": "AVL",
-   "pos": "MID",
-   "price": 6.2,
-   "selected": 8.7,
-   "points": 41
-  },
-  "112": {
-   "name": "Van Hecke",
-   "team": "TOT",
-   "pos": "DEF",
-   "price": 5.2,
-   "selected": 19.4,
-   "points": 63
-  },
-  "129": {
-   "name": "Ayari",
-   "team": "BHA",
-   "pos": "MID",
-   "price": 5.5,
-   "selected": 2.4,
-   "points": 49
-  },
-  "496": {
-   "name": "Kinsky",
-   "team": "TOT",
-   "pos": "GK",
-   "price": 4.4,
-   "selected": 16.2,
-   "points": 47
+   "selected": 25.0,
+   "points": 59
   },
   "8": {
    "name": "Calafiori",
    "team": "ARS",
    "pos": "DEF",
    "price": 5.9,
-   "selected": 48.3,
+   "selected": 47.3,
    "points": 58
   },
   "87": {
@@ -7182,104 +7535,192 @@
    "team": "BRE",
    "pos": "DEF",
    "price": 4.5,
-   "selected": 3.9,
-   "points": 48
+   "selected": 4.2,
+   "points": 62
   },
   "259": {
    "name": "Diop",
    "team": "IPS",
    "pos": "DEF",
-   "price": 3.9,
-   "selected": 9.5,
-   "points": 21
+   "price": 3.8,
+   "selected": 9.1,
+   "points": 22
   },
   "480": {
    "name": "Gibbs-White",
    "team": "NFO",
    "pos": "MID",
    "price": 7.8,
-   "selected": 8.8,
-   "points": 41
+   "selected": 10.0,
+   "points": 54
   },
   "154": {
    "name": "Palmer",
    "team": "CHE",
    "pos": "MID",
-   "price": 9.8,
-   "selected": 27.3,
-   "points": 49
-  },
-  "399": {
-   "name": "Cherki",
-   "team": "MCI",
-   "pos": "MID",
-   "price": 7.8,
-   "selected": 31.8,
-   "points": 55
+   "price": 9.7,
+   "selected": 24.4,
+   "points": 51
   },
   "127": {
    "name": "Gomez",
    "team": "BHA",
    "pos": "MID",
    "price": 5.1,
-   "selected": 4.6,
-   "points": 54
-  },
-  "109": {
-   "name": "Verbruggen",
-   "team": "BHA",
-   "pos": "GK",
-   "price": 4.7,
-   "selected": 24.7,
-   "points": 59
-  },
-  "165": {
-   "name": "João Pedro",
-   "team": "CHE",
-   "pos": "FWD",
-   "price": 7.6,
-   "selected": 27.7,
-   "points": 47
+   "selected": 4.5,
+   "points": 56
   },
   "557": {
    "name": "Tzolis",
    "team": "ARS",
    "pos": "MID",
    "price": 6.1,
-   "selected": 3.8,
-   "points": 23
+   "selected": 3.6,
+   "points": 24
+  },
+  "411": {
+   "name": "Haaland",
+   "team": "MCI",
+   "pos": "FWD",
+   "price": 15.7,
+   "selected": 75.6,
+   "points": 81
+  },
+  "79": {
+   "name": "Evanilson",
+   "team": "BOU",
+   "pos": "FWD",
+   "price": 6.7,
+   "selected": 29.5,
+   "points": 74
+  },
+  "109": {
+   "name": "Verbruggen",
+   "team": "BHA",
+   "pos": "GK",
+   "price": 4.8,
+   "selected": 25.7,
+   "points": 61
+  },
+  "399": {
+   "name": "Cherki",
+   "team": "MCI",
+   "pos": "MID",
+   "price": 7.7,
+   "selected": 27.8,
+   "points": 55
+  },
+  "165": {
+   "name": "João Pedro",
+   "team": "CHE",
+   "pos": "FWD",
+   "price": 7.5,
+   "selected": 25.5,
+   "points": 47
   },
   "418": {
    "name": "Maguire",
    "team": "MUN",
    "pos": "DEF",
    "price": 4.5,
-   "selected": 4.6,
-   "points": 19
+   "selected": 4.3,
+   "points": 18
   },
-  "113": {
-   "name": "F.Kadıoğlu",
+  "1": {
+   "name": "Raya",
+   "team": "ARS",
+   "pos": "GK",
+   "price": 6.2,
+   "selected": 42.6,
+   "points": 63
+  },
+  "4": {
+   "name": "Gabriel",
+   "team": "ARS",
+   "pos": "DEF",
+   "price": 8.1,
+   "selected": 27.2,
+   "points": 68
+  },
+  "566": {
+   "name": "Silva",
+   "team": "BOU",
+   "pos": "DEF",
+   "price": 5.1,
+   "selected": 4.4,
+   "points": 52
+  },
+  "115": {
+   "name": "De Cuyper",
    "team": "BHA",
    "pos": "DEF",
-   "price": 4.3,
-   "selected": 1.2,
-   "points": 29
+   "price": 5.6,
+   "selected": 51.2,
+   "points": 78
   },
-  "499": {
-   "name": "Pedro Porro",
+  "68": {
+   "name": "Tavernier",
+   "team": "BOU",
+   "pos": "MID",
+   "price": 6.8,
+   "selected": 35.4,
+   "points": 76
+  },
+  "124": {
+   "name": "Groß",
+   "team": "BHA",
+   "pos": "MID",
+   "price": 6.4,
+   "selected": 49.6,
+   "points": 76
+  },
+  "40": {
+   "name": "Rogers",
+   "team": "CHE",
+   "pos": "MID",
+   "price": 8.3,
+   "selected": 53.7,
+   "points": 59
+  },
+  "166": {
+   "name": "N.Jackson",
+   "team": "AVL",
+   "pos": "FWD",
+   "price": 7.3,
+   "selected": 36.8,
+   "points": 58
+  },
+  "497": {
+   "name": "Dubravka",
+   "team": "TOT",
+   "pos": "GK",
+   "price": 3.9,
+   "selected": 13.7,
+   "points": 0
+  },
+  "53": {
+   "name": "Manzambi",
+   "team": "AVL",
+   "pos": "MID",
+   "price": 6.2,
+   "selected": 8.9,
+   "points": 50
+  },
+  "112": {
+   "name": "Van Hecke",
    "team": "TOT",
    "pos": "DEF",
    "price": 5.3,
-   "selected": 5.2,
-   "points": 27
+   "selected": 23.0,
+   "points": 70
   },
-  "28": {
-   "name": "Martinez",
-   "team": "CHE",
-   "pos": "GK",
-   "price": 4.9,
-   "selected": 3.1,
-   "points": 21
+  "129": {
+   "name": "Ayari",
+   "team": "BHA",
+   "pos": "MID",
+   "price": 5.5,
+   "selected": 2.3,
+   "points": 51
   },
   "503": {
    "name": "Van de Ven",
@@ -7287,7 +7728,31 @@
    "pos": "DEF",
    "price": 5.0,
    "selected": 3.9,
+   "points": 36
+  },
+  "113": {
+   "name": "F.Kadıoğlu",
+   "team": "BHA",
+   "pos": "DEF",
+   "price": 4.3,
+   "selected": 1.2,
    "points": 31
+  },
+  "28": {
+   "name": "Martinez",
+   "team": "CHE",
+   "pos": "GK",
+   "price": 4.9,
+   "selected": 3.1,
+   "points": 23
+  },
+  "499": {
+   "name": "Pedro Porro",
+   "team": "TOT",
+   "pos": "DEF",
+   "price": 5.3,
+   "selected": 5.5,
+   "points": 27
   },
   "43": {
    "name": "Tielemans",
@@ -7295,111 +7760,95 @@
    "pos": "MID",
    "price": 5.6,
    "selected": 1.1,
-   "points": 35
+   "points": 37
   },
   "552": {
    "name": "Brobbey",
    "team": "SUN",
    "pos": "FWD",
-   "price": 5.7,
-   "selected": 4.0,
+   "price": 5.6,
+   "selected": 3.6,
    "points": 32
-  },
-  "391": {
-   "name": "Gvardiol",
-   "team": "MCI",
-   "pos": "DEF",
-   "price": 5.5,
-   "selected": 19.5,
-   "points": 45
   },
   "426": {
    "name": "B.Fernandes",
    "team": "MUN",
    "pos": "MID",
    "price": 11.6,
-   "selected": 19.9,
-   "points": 47
+   "selected": 19.6,
+   "points": 51
   },
   "301": {
    "name": "Palmer",
    "team": "IPS",
    "pos": "GK",
    "price": 3.9,
-   "selected": 3.3,
+   "selected": 3.1,
    "points": 0
-  },
-  "454": {
-   "name": "Elanga",
-   "team": "NEW",
-   "pos": "MID",
-   "price": 6.0,
-   "selected": 2.2,
-   "points": 23
   },
   "212": {
    "name": "Hughes",
    "team": "CRY",
    "pos": "MID",
-   "price": 4.3,
-   "selected": 5.4,
+   "price": 4.2,
+   "selected": 5.1,
    "points": 4
   },
-  "334": {
-   "name": "Muharemović",
-   "team": "LEE",
-   "pos": "DEF",
-   "price": 5.1,
-   "selected": 7.4,
-   "points": 58
-  },
-  "623": {
-   "name": "Bentley",
-   "team": "COV",
-   "pos": "GK",
-   "price": 4.0,
-   "selected": 1.0,
-   "points": 0
-  },
-  "388": {
-   "name": "Guéhi",
-   "team": "MCI",
-   "pos": "DEF",
-   "price": 5.9,
-   "selected": 12.3,
-   "points": 39
+  "366": {
+   "name": "Wirtz",
+   "team": "LIV",
+   "pos": "MID",
+   "price": 7.6,
+   "selected": 20.8,
+   "points": 67
   },
   "86": {
    "name": "Lewis-Potter",
    "team": "BRE",
    "pos": "MID",
    "price": 5.5,
-   "selected": 1.8,
-   "points": 55
+   "selected": 2.2,
+   "points": 58
+  },
+  "334": {
+   "name": "Muharemović",
+   "team": "LEE",
+   "pos": "DEF",
+   "price": 5.2,
+   "selected": 9.5,
+   "points": 66
   },
   "330": {
    "name": "Bogle",
    "team": "LEE",
    "pos": "DEF",
-   "price": 4.8,
-   "selected": 11.9,
-   "points": 62
+   "price": 4.9,
+   "selected": 12.2,
+   "points": 67
   },
   "427": {
    "name": "Mbeumo",
    "team": "MUN",
    "pos": "MID",
-   "price": 7.8,
-   "selected": 17.5,
-   "points": 47
+   "price": 7.7,
+   "selected": 15.5,
+   "points": 48
   },
   "453": {
    "name": "Barnes",
    "team": "NEW",
    "pos": "MID",
    "price": 6.0,
-   "selected": 5.6,
-   "points": 51
+   "selected": 6.6,
+   "points": 60
+  },
+  "464": {
+   "name": "Wissa",
+   "team": "NEW",
+   "pos": "FWD",
+   "price": 5.8,
+   "selected": 6.9,
+   "points": 23
   },
   "308": {
    "name": "Furlong",
@@ -7408,14 +7857,6 @@
    "price": 3.9,
    "selected": 0.5,
    "points": 2
-  },
-  "464": {
-   "name": "Wissa",
-   "team": "NEW",
-   "pos": "FWD",
-   "price": 5.9,
-   "selected": 7.4,
-   "points": 23
   },
   "422": {
    "name": "Mazraoui",
@@ -7430,16 +7871,16 @@
    "team": "MCI",
    "pos": "DEF",
    "price": 6.2,
-   "selected": 8.0,
-   "points": 17
+   "selected": 7.8,
+   "points": 18
   },
   "356": {
    "name": "Virgil",
    "team": "LIV",
    "pos": "DEF",
    "price": 6.4,
-   "selected": 14.6,
-   "points": 49
+   "selected": 15.2,
+   "points": 53
   },
   "498": {
    "name": "Senesi",
@@ -7449,13 +7890,21 @@
    "selected": 2.9,
    "points": 13
   },
+  "142": {
+   "name": "James",
+   "team": "CHE",
+   "pos": "DEF",
+   "price": 5.2,
+   "selected": 3.0,
+   "points": 3
+  },
   "377": {
    "name": "Munoz",
    "team": "LIV",
    "pos": "MID",
-   "price": 6.5,
+   "price": 6.4,
    "selected": 0.6,
-   "points": 33
+   "points": 34
   },
   "55": {
    "name": "Watkins",
@@ -7469,8 +7918,8 @@
    "name": "Phillips",
    "team": "HUL",
    "pos": "GK",
-   "price": 4.0,
-   "selected": 1.3,
+   "price": 3.9,
+   "selected": 1.2,
    "points": 0
   },
   "556": {
@@ -7478,217 +7927,209 @@
    "team": "HUL",
    "pos": "DEF",
    "price": 3.9,
-   "selected": 1.1,
+   "selected": 1.0,
    "points": 1
-  },
-  "142": {
-   "name": "James",
-   "team": "CHE",
-   "pos": "DEF",
-   "price": 5.2,
-   "selected": 3.1,
-   "points": 3
   },
   "272": {
    "name": "Kusi-Asare",
    "team": "FUL",
    "pos": "FWD",
    "price": 4.3,
-   "selected": 4.0,
+   "selected": 3.8,
    "points": 0
-  },
-  "156": {
-   "name": "Neto",
-   "team": "CHE",
-   "pos": "MID",
-   "price": 6.6,
-   "selected": 4.6,
-   "points": 42
   },
   "138": {
    "name": "Kostoulas",
    "team": "BHA",
    "pos": "FWD",
    "price": 5.7,
-   "selected": 8.8,
+   "selected": 7.3,
    "points": 48
+  },
+  "379": {
+   "name": "Isak",
+   "team": "LIV",
+   "pos": "FWD",
+   "price": 9.4,
+   "selected": 29.8,
+   "points": 68
   },
   "173": {
    "name": "Thomas",
    "team": "COV",
    "pos": "DEF",
    "price": 4.0,
-   "selected": 6.8,
-   "points": 35
+   "selected": 6.7,
+   "points": 36
   },
-  "305": {
-   "name": "Davis",
-   "team": "IPS",
-   "pos": "DEF",
-   "price": 4.0,
-   "selected": 6.1,
-   "points": 29
+  "156": {
+   "name": "Neto",
+   "team": "CHE",
+   "pos": "MID",
+   "price": 6.6,
+   "selected": 4.2,
+   "points": 51
   }
  },
  "gw_news": {
-  "event": 11,
+  "event": 12,
   "fixtures": [
    {
     "home": {
-     "short": "MCI",
-     "name": "Man City"
-    },
-    "away": {
-     "short": "FUL",
-     "name": "Fulham"
-    },
-    "hs": 1,
-    "as": 1,
-    "kickoff": "2026-11-21T12:30:00Z",
-    "started": true,
-    "finished": true,
-    "minutes": 90
-   },
-   {
-    "home": {
-     "short": "AVL",
-     "name": "Aston Villa"
-    },
-    "away": {
-     "short": "SUN",
-     "name": "Sunderland"
-    },
-    "hs": 0,
-    "as": 0,
-    "kickoff": "2026-11-21T15:00:00Z",
-    "started": true,
-    "finished": true,
-    "minutes": 90
-   },
-   {
-    "home": {
-     "short": "BOU",
-     "name": "Bournemouth"
-    },
-    "away": {
      "short": "NFO",
      "name": "Nott'm Forest"
     },
-    "hs": 2,
-    "as": 0,
-    "kickoff": "2026-11-21T15:00:00Z",
-    "started": true,
-    "finished": true,
-    "minutes": 90
-   },
-   {
-    "home": {
+    "away": {
      "short": "CHE",
      "name": "Chelsea"
     },
-    "away": {
+    "hs": 3,
+    "as": 2,
+    "kickoff": "2026-11-27T20:00:00Z",
+    "started": true,
+    "finished": true,
+    "minutes": 90
+   },
+   {
+    "home": {
      "short": "LEE",
      "name": "Leeds"
     },
-    "hs": 1,
-    "as": 4,
-    "kickoff": "2026-11-21T15:00:00Z",
-    "started": true,
-    "finished": true,
-    "minutes": 90
-   },
-   {
-    "home": {
+    "away": {
      "short": "COV",
      "name": "Coventry City"
     },
-    "away": {
-     "short": "CRY",
-     "name": "Crystal Palace"
-    },
     "hs": 3,
-    "as": 2,
-    "kickoff": "2026-11-21T15:00:00Z",
-    "started": true,
-    "finished": true,
-    "minutes": 90
-   },
-   {
-    "home": {
-     "short": "TOT",
-     "name": "Spurs"
-    },
-    "away": {
-     "short": "IPS",
-     "name": "Ipswich Town"
-    },
-    "hs": 2,
     "as": 0,
-    "kickoff": "2026-11-21T15:00:00Z",
+    "kickoff": "2026-11-28T15:00:00Z",
     "started": true,
     "finished": true,
     "minutes": 90
    },
    {
     "home": {
-     "short": "NEW",
-     "name": "Newcastle"
-    },
-    "away": {
-     "short": "ARS",
-     "name": "Arsenal"
-    },
-    "hs": 2,
-    "as": 2,
-    "kickoff": "2026-11-21T17:30:00Z",
-    "started": true,
-    "finished": true,
-    "minutes": 90
-   },
-   {
-    "home": {
-     "short": "HUL",
-     "name": "Hull City"
-    },
-    "away": {
-     "short": "BHA",
-     "name": "Brighton"
-    },
-    "hs": 2,
-    "as": 0,
-    "kickoff": "2026-11-22T14:00:00Z",
-    "started": true,
-    "finished": true,
-    "minutes": 90
-   },
-   {
-    "home": {
-     "short": "LIV",
-     "name": "Liverpool"
-    },
-    "away": {
      "short": "MUN",
      "name": "Man Utd"
     },
-    "hs": 4,
-    "as": 0,
-    "kickoff": "2026-11-22T16:30:00Z",
+    "away": {
+     "short": "BRE",
+     "name": "Brentford"
+    },
+    "hs": 0,
+    "as": 4,
+    "kickoff": "2026-11-28T15:00:00Z",
     "started": true,
     "finished": true,
     "minutes": 90
    },
    {
     "home": {
-     "short": "BRE",
-     "name": "Brentford"
+     "short": "IPS",
+     "name": "Ipswich Town"
     },
     "away": {
+     "short": "AVL",
+     "name": "Aston Villa"
+    },
+    "hs": 2,
+    "as": 2,
+    "kickoff": "2026-11-28T17:30:00Z",
+    "started": true,
+    "finished": true,
+    "minutes": 90
+   },
+   {
+    "home": {
      "short": "EVE",
      "name": "Everton"
     },
-    "hs": 4,
-    "as": 0,
-    "kickoff": "2026-11-23T20:00:00Z",
+    "away": {
+     "short": "LIV",
+     "name": "Liverpool"
+    },
+    "hs": 1,
+    "as": 1,
+    "kickoff": "2026-11-29T12:00:00Z",
+    "started": true,
+    "finished": true,
+    "minutes": 90
+   },
+   {
+    "home": {
+     "short": "BHA",
+     "name": "Brighton"
+    },
+    "away": {
+     "short": "NEW",
+     "name": "Newcastle"
+    },
+    "hs": 0,
+    "as": 1,
+    "kickoff": "2026-11-29T14:05:00Z",
+    "started": true,
+    "finished": true,
+    "minutes": 90
+   },
+   {
+    "home": {
+     "short": "CRY",
+     "name": "Crystal Palace"
+    },
+    "away": {
+     "short": "HUL",
+     "name": "Hull City"
+    },
+    "hs": 2,
+    "as": 3,
+    "kickoff": "2026-11-29T14:05:00Z",
+    "started": true,
+    "finished": true,
+    "minutes": 90
+   },
+   {
+    "home": {
+     "short": "FUL",
+     "name": "Fulham"
+    },
+    "away": {
+     "short": "BOU",
+     "name": "Bournemouth"
+    },
+    "hs": 1,
+    "as": 2,
+    "kickoff": "2026-11-29T14:05:00Z",
+    "started": true,
+    "finished": true,
+    "minutes": 90
+   },
+   {
+    "home": {
+     "short": "SUN",
+     "name": "Sunderland"
+    },
+    "away": {
+     "short": "TOT",
+     "name": "Spurs"
+    },
+    "hs": 0,
+    "as": 2,
+    "kickoff": "2026-11-29T14:05:00Z",
+    "started": true,
+    "finished": true,
+    "minutes": 90
+   },
+   {
+    "home": {
+     "short": "ARS",
+     "name": "Arsenal"
+    },
+    "away": {
+     "short": "MCI",
+     "name": "Man City"
+    },
+    "hs": 2,
+    "as": 2,
+    "kickoff": "2026-11-29T16:30:00Z",
     "started": true,
     "finished": true,
     "minutes": 90
@@ -7696,106 +8137,133 @@
   ],
   "performers": [
    {
-    "name": "Lewis-Potter",
-    "team": "BRE",
+    "name": "Longstaff",
+    "team": "LEE",
+    "pos": "MID",
+    "points": 19,
+    "goals": 2,
+    "assists": 1,
+    "clean": 1,
+    "bonus": 3,
+    "minutes": 69,
+    "owners": []
+   },
+   {
+    "name": "Maddison",
+    "team": "TOT",
     "pos": "MID",
     "points": 16,
     "goals": 2,
     "assists": 0,
     "clean": 1,
     "bonus": 3,
-    "minutes": 73,
+    "minutes": 70,
+    "owners": []
+   },
+   {
+    "name": "O.Dango",
+    "team": "BRE",
+    "pos": "MID",
+    "points": 14,
+    "goals": 0,
+    "assists": 3,
+    "clean": 1,
+    "bonus": 2,
+    "minutes": 86,
+    "owners": []
+   },
+   {
+    "name": "Ajer",
+    "team": "BRE",
+    "pos": "DEF",
+    "points": 14,
+    "goals": 1,
+    "assists": 0,
+    "clean": 1,
+    "bonus": 0,
+    "minutes": 90,
     "owners": [
-     6341322
+     7598024
     ]
    },
    {
-    "name": "Okafor",
-    "team": "LEE",
+    "name": "Slater",
+    "team": "HUL",
     "pos": "MID",
-    "points": 15,
+    "points": 13,
+    "goals": 1,
+    "assists": 1,
+    "clean": 1,
+    "bonus": 2,
+    "minutes": 86,
+    "owners": []
+   },
+   {
+    "name": "Gibbs-White",
+    "team": "NFO",
+    "pos": "MID",
+    "points": 13,
+    "goals": 2,
+    "assists": 0,
+    "clean": 0,
+    "bonus": 1,
+    "minutes": 90,
+    "owners": [
+     7598024,
+     7693414
+    ]
+   },
+   {
+    "name": "Emegha",
+    "team": "CHE",
+    "pos": "FWD",
+    "points": 12,
     "goals": 2,
     "assists": 0,
     "clean": 0,
     "bonus": 3,
-    "minutes": 72,
-    "owners": []
-   },
-   {
-    "name": "Hill",
-    "team": "BOU",
-    "pos": "DEF",
-    "points": 14,
-    "goals": 0,
-    "assists": 1,
-    "clean": 1,
-    "bonus": 3,
-    "minutes": 90,
-    "owners": []
-   },
-   {
-    "name": "Wirtz",
-    "team": "LIV",
-    "pos": "MID",
-    "points": 14,
-    "goals": 1,
-    "assists": 1,
-    "clean": 1,
-    "bonus": 3,
-    "minutes": 90,
+    "minutes": 45,
     "owners": []
    },
    {
     "name": "McBurnie",
     "team": "HUL",
     "pos": "FWD",
-    "points": 13,
+    "points": 12,
+    "goals": 1,
+    "assists": 1,
+    "clean": 1,
+    "bonus": 3,
+    "minutes": 83,
+    "owners": []
+   },
+   {
+    "name": "Wilson",
+    "team": "BRE",
+    "pos": "FWD",
+    "points": 12,
     "goals": 2,
     "assists": 0,
-    "clean": 1,
+    "clean": 0,
     "bonus": 3,
-    "minutes": 90,
+    "minutes": 52,
     "owners": []
    },
    {
-    "name": "Williams-Barnett",
-    "team": "TOT",
+    "name": "Gomes",
+    "team": "AVL",
     "pos": "MID",
-    "points": 13,
+    "points": 11,
     "goals": 1,
-    "assists": 1,
-    "clean": 1,
+    "assists": 0,
+    "clean": 0,
     "bonus": 3,
-    "minutes": 63,
-    "owners": []
-   },
-   {
-    "name": "Ngumoha",
-    "team": "LIV",
-    "pos": "MID",
-    "points": 13,
-    "goals": 1,
-    "assists": 1,
-    "clean": 1,
-    "bonus": 2,
     "minutes": 77,
     "owners": []
    },
    {
-    "name": "Yeremy",
-    "team": "CRY",
-    "pos": "MID",
-    "points": 12,
-    "goals": 1,
-    "assists": 1,
-    "clean": 0,
-    "bonus": 3,
-    "minutes": 78,
-    "owners": []
-   },
-   {
-    "name": "Roefs",
-    "team": "SUN",
+    "name": "Horníček",
+    "team": "NEW",
     "pos": "GK",
     "points": 11,
     "goals": 0,
@@ -7806,7 +8274,19 @@
     "owners": []
    },
    {
-    "name": "Pedro Porro",
+    "name": "Gudmundsson",
+    "team": "LEE",
+    "pos": "DEF",
+    "points": 11,
+    "goals": 0,
+    "assists": 1,
+    "clean": 1,
+    "bonus": 2,
+    "minutes": 82,
+    "owners": []
+   },
+   {
+    "name": "Robertson",
     "team": "TOT",
     "pos": "DEF",
     "points": 11,
@@ -7815,212 +8295,85 @@
     "clean": 1,
     "bonus": 2,
     "minutes": 90,
+    "owners": []
+   },
+   {
+    "name": "Szoboszlai",
+    "team": "LIV",
+    "pos": "MID",
+    "points": 10,
+    "goals": 1,
+    "assists": 0,
+    "clean": 0,
+    "bonus": 3,
+    "minutes": 90,
+    "owners": []
+   },
+   {
+    "name": "Tavernier",
+    "team": "BOU",
+    "pos": "MID",
+    "points": 10,
+    "goals": 1,
+    "assists": 0,
+    "clean": 0,
+    "bonus": 3,
+    "minutes": 90,
     "owners": [
-     4762060
+     7587350,
+     4762060,
+     7599534,
+     6341322,
+     7628837,
+     7592803
     ]
-   },
-   {
-    "name": "Anderson",
-    "team": "MCI",
-    "pos": "MID",
-    "points": 10,
-    "goals": 1,
-    "assists": 0,
-    "clean": 0,
-    "bonus": 3,
-    "minutes": 90,
-    "owners": []
-   },
-   {
-    "name": "Eze",
-    "team": "ARS",
-    "pos": "MID",
-    "points": 10,
-    "goals": 1,
-    "assists": 0,
-    "clean": 0,
-    "bonus": 3,
-    "minutes": 69,
-    "owners": []
-   },
-   {
-    "name": "Janelt",
-    "team": "BRE",
-    "pos": "MID",
-    "points": 10,
-    "goals": 1,
-    "assists": 0,
-    "clean": 1,
-    "bonus": 2,
-    "minutes": 81,
-    "owners": []
-   },
-   {
-    "name": "Rudoni",
-    "team": "COV",
-    "pos": "MID",
-    "points": 10,
-    "goals": 0,
-    "assists": 2,
-    "clean": 0,
-    "bonus": 2,
-    "minutes": 90,
-    "owners": []
-   },
-   {
-    "name": "Tzolakis",
-    "team": "HUL",
-    "pos": "GK",
-    "points": 10,
-    "goals": 0,
-    "assists": 0,
-    "clean": 1,
-    "bonus": 2,
-    "minutes": 90,
-    "owners": []
    }
   ],
-  "average": 35,
-  "highest": 106,
-  "finished": true
+  "average": 46,
+  "highest": 115,
+  "finished": false
  },
  "next_event": {
-  "event": 12,
-  "deadline": "2026-11-27T18:30:00Z"
+  "event": 13,
+  "deadline": "2026-12-01T18:30:00Z"
  },
- "fetched_at": "2026-11-24 18:09 UTC",
+ "fetched_at": "2026-11-30 14:49 UTC",
  "predictions": {
-  "from_event": 11,
+  "from_event": 12,
   "events": [
-   12,
    13,
-   14
+   14,
+   15
   ],
   "managers": {
-   "7587350": {
-    "gws": [
-     {
-      "event": 12,
-      "pts": 60.3,
-      "captain": "De Cuyper",
-      "captain_xp": 12.0,
-      "captain_vs": "NEW (H)",
-      "top": [
-       {
-        "name": "De Cuyper",
-        "xp": 6.0
-       },
-       {
-        "name": "Gabriel",
-        "xp": 5.9
-       },
-       {
-        "name": "Groß",
-        "xp": 5.9
-       }
-      ]
-     },
-     {
-      "event": 13,
-      "pts": 62.0,
-      "captain": "Haaland",
-      "captain_xp": 14.4,
-      "captain_vs": "LEE (H)",
-      "top": [
-       {
-        "name": "Haaland",
-        "xp": 7.2
-       },
-       {
-        "name": "Van Hecke",
-        "xp": 5.8
-       },
-       {
-        "name": "Rogers",
-        "xp": 5.8
-       }
-      ]
-     },
-     {
-      "event": 14,
-      "pts": 65.6,
-      "captain": "Tavernier",
-      "captain_xp": 12.7,
-      "captain_vs": "HUL (H)",
-      "top": [
-       {
-        "name": "Tavernier",
-        "xp": 6.4
-       },
-       {
-        "name": "De Cuyper",
-        "xp": 6.2
-       },
-       {
-        "name": "Gabriel",
-        "xp": 6.2
-       }
-      ]
-     }
-    ],
-    "total": 187.9,
-    "flags": [
-     {
-      "name": "Raya",
-      "chance": 50,
-      "news": "Shoulder injury - 50% chance of playing"
-     }
-    ]
-   },
    "7598024": {
     "gws": [
      {
-      "event": 12,
-      "pts": 52.4,
-      "captain": "Palmer",
-      "captain_xp": 10.5,
-      "captain_vs": "NFO (A)",
-      "top": [
-       {
-        "name": "Palmer",
-        "xp": 5.3
-       },
-       {
-        "name": "Haaland",
-        "xp": 5.1
-       },
-       {
-        "name": "Calafiori",
-        "xp": 5.0
-       }
-      ]
-     },
-     {
       "event": 13,
-      "pts": 56.7,
+      "pts": 55.5,
       "captain": "Haaland",
-      "captain_xp": 14.4,
+      "captain_xp": 14.6,
       "captain_vs": "LEE (H)",
       "top": [
        {
         "name": "Haaland",
-        "xp": 7.2
-       },
-       {
-        "name": "Palmer",
-        "xp": 5.7
+        "xp": 7.3
        },
        {
         "name": "Gibbs-White",
-        "xp": 5.1
+        "xp": 5.6
+       },
+       {
+        "name": "Palmer",
+        "xp": 5.5
        }
       ]
      },
      {
       "event": 14,
-      "pts": 55.3,
+      "pts": 53.4,
       "captain": "Haaland",
-      "captain_xp": 11.7,
+      "captain_xp": 11.9,
       "captain_vs": "BRE (A)",
       "top": [
        {
@@ -8029,40 +8382,135 @@
        },
        {
         "name": "Evanilson",
-        "xp": 5.5
+        "xp": 5.9
        },
        {
-        "name": "Calafiori",
-        "xp": 5.2
+        "name": "Gibbs-White",
+        "xp": 4.7
+       }
+      ]
+     },
+     {
+      "event": 15,
+      "pts": 52.5,
+      "captain": "Haaland",
+      "captain_xp": 12.9,
+      "captain_vs": "CHE (H)",
+      "top": [
+       {
+        "name": "Haaland",
+        "xp": 6.4
+       },
+       {
+        "name": "Gibbs-White",
+        "xp": 5.0
+       },
+       {
+        "name": "Konsa",
+        "xp": 4.6
        }
       ]
      }
     ],
-    "total": 164.4,
+    "total": 161.4,
     "flags": [
      {
       "name": "João Pedro",
       "chance": 0,
       "news": "Thigh injury - Unknown return date"
+     },
+     {
+      "name": "Maguire",
+      "chance": 0,
+      "news": "Suspended until 5 Dec"
      }
     ]
    },
-   "4762060": {
+   "7587350": {
     "gws": [
      {
-      "event": 12,
-      "pts": 52.7,
-      "captain": "Groß",
-      "captain_xp": 11.7,
-      "captain_vs": "NEW (H)",
+      "event": 13,
+      "pts": 63.8,
+      "captain": "Haaland",
+      "captain_xp": 14.6,
+      "captain_vs": "LEE (H)",
       "top": [
        {
-        "name": "Groß",
+        "name": "Haaland",
+        "xp": 7.3
+       },
+       {
+        "name": "Van Hecke",
         "xp": 5.9
        },
        {
         "name": "Rogers",
-        "xp": 5.3
+        "xp": 5.6
+       }
+      ]
+     },
+     {
+      "event": 14,
+      "pts": 66.9,
+      "captain": "Tavernier",
+      "captain_xp": 13.2,
+      "captain_vs": "HUL (H)",
+      "top": [
+       {
+        "name": "Tavernier",
+        "xp": 6.6
+       },
+       {
+        "name": "De Cuyper",
+        "xp": 6.5
+       },
+       {
+        "name": "Gabriel",
+        "xp": 6.0
+       }
+      ]
+     },
+     {
+      "event": 15,
+      "pts": 63.9,
+      "captain": "Gabriel",
+      "captain_xp": 12.9,
+      "captain_vs": "BOU (H)",
+      "top": [
+       {
+        "name": "Gabriel",
+        "xp": 6.4
+       },
+       {
+        "name": "Haaland",
+        "xp": 6.4
+       },
+       {
+        "name": "De Cuyper",
+        "xp": 6.3
+       }
+      ]
+     }
+    ],
+    "total": 194.6,
+    "flags": []
+   },
+   "4762060": {
+    "gws": [
+     {
+      "event": 13,
+      "pts": 56.2,
+      "captain": "Haaland",
+      "captain_xp": 14.6,
+      "captain_vs": "LEE (H)",
+      "top": [
+       {
+        "name": "Haaland",
+        "xp": 7.3
+       },
+       {
+        "name": "Rogers",
+        "xp": 5.6
        },
        {
         "name": "Tavernier",
@@ -8071,55 +8519,50 @@
       ]
      },
      {
-      "event": 13,
-      "pts": 56.2,
-      "captain": "Haaland",
-      "captain_xp": 14.4,
-      "captain_vs": "LEE (H)",
-      "top": [
-       {
-        "name": "Haaland",
-        "xp": 7.2
-       },
-       {
-        "name": "Rogers",
-        "xp": 5.8
-       },
-       {
-        "name": "Tavernier",
-        "xp": 5.0
-       }
-      ]
-     },
-     {
       "event": 14,
-      "pts": 57.8,
+      "pts": 58.9,
       "captain": "Tavernier",
-      "captain_xp": 12.7,
+      "captain_xp": 13.2,
       "captain_vs": "HUL (H)",
       "top": [
        {
         "name": "Tavernier",
-        "xp": 6.4
-       },
-       {
-        "name": "Groß",
-        "xp": 6.0
+        "xp": 6.6
        },
        {
         "name": "Haaland",
         "xp": 5.9
+       },
+       {
+        "name": "Groß",
+        "xp": 5.9
+       }
+      ]
+     },
+     {
+      "event": 15,
+      "pts": 54.2,
+      "captain": "Haaland",
+      "captain_xp": 12.9,
+      "captain_vs": "CHE (H)",
+      "top": [
+       {
+        "name": "Haaland",
+        "xp": 6.4
+       },
+       {
+        "name": "Groß",
+        "xp": 5.7
+       },
+       {
+        "name": "Manzambi",
+        "xp": 4.7
        }
       ]
      }
     ],
-    "total": 166.7,
+    "total": 169.3,
     "flags": [
-     {
-      "name": "Raya",
-      "chance": 50,
-      "news": "Shoulder injury - 50% chance of playing"
-     },
      {
       "name": "Brobbey",
       "chance": 0,
@@ -8130,294 +8573,288 @@
    "7599534": {
     "gws": [
      {
-      "event": 12,
-      "pts": 59.2,
-      "captain": "B.Fernandes",
-      "captain_xp": 12.1,
-      "captain_vs": "BRE (H)",
-      "top": [
-       {
-        "name": "B.Fernandes",
-        "xp": 6.0
-       },
-       {
-        "name": "De Cuyper",
-        "xp": 6.0
-       },
-       {
-        "name": "Groß",
-        "xp": 5.9
-       }
-      ]
-     },
-     {
       "event": 13,
-      "pts": 60.0,
+      "pts": 63.7,
       "captain": "Haaland",
-      "captain_xp": 14.4,
+      "captain_xp": 14.6,
       "captain_vs": "LEE (H)",
       "top": [
        {
         "name": "Haaland",
-        "xp": 7.2
+        "xp": 7.3
+       },
+       {
+        "name": "Van Hecke",
+        "xp": 5.9
        },
        {
         "name": "Rogers",
-        "xp": 5.8
-       },
-       {
-        "name": "B.Fernandes",
         "xp": 5.6
        }
       ]
      },
      {
       "event": 14,
-      "pts": 62.5,
+      "pts": 65.8,
       "captain": "B.Fernandes",
-      "captain_xp": 13.5,
+      "captain_xp": 13.3,
       "captain_vs": "COV (H)",
       "top": [
        {
         "name": "B.Fernandes",
-        "xp": 6.8
+        "xp": 6.7
+       },
+       {
+        "name": "Tavernier",
+        "xp": 6.6
        },
        {
         "name": "De Cuyper",
-        "xp": 6.2
+        "xp": 6.5
+       }
+      ]
+     },
+     {
+      "event": 15,
+      "pts": 61.9,
+      "captain": "Haaland",
+      "captain_xp": 12.9,
+      "captain_vs": "CHE (H)",
+      "top": [
+       {
+        "name": "Haaland",
+        "xp": 6.4
        },
        {
-        "name": "Groß",
-        "xp": 6.0
+        "name": "De Cuyper",
+        "xp": 6.3
+       },
+       {
+        "name": "B.Fernandes",
+        "xp": 6.1
        }
       ]
      }
     ],
-    "total": 181.7,
+    "total": 191.4,
     "flags": []
    },
    "6341322": {
     "gws": [
      {
-      "event": 12,
-      "pts": 59.5,
-      "captain": "De Cuyper",
-      "captain_xp": 12.0,
-      "captain_vs": "NEW (H)",
-      "top": [
-       {
-        "name": "De Cuyper",
-        "xp": 6.0
-       },
-       {
-        "name": "Groß",
-        "xp": 5.9
-       },
-       {
-        "name": "Rogers",
-        "xp": 5.3
-       }
-      ]
-     },
-     {
       "event": 13,
-      "pts": 59.6,
+      "pts": 64.6,
       "captain": "Haaland",
-      "captain_xp": 14.4,
+      "captain_xp": 14.6,
       "captain_vs": "LEE (H)",
       "top": [
        {
         "name": "Haaland",
-        "xp": 7.2
+        "xp": 7.3
        },
        {
-        "name": "Rogers",
-        "xp": 5.8
+        "name": "Wirtz",
+        "xp": 6.4
        },
        {
-        "name": "Tavernier",
-        "xp": 5.0
+        "name": "Van Hecke",
+        "xp": 5.9
        }
       ]
      },
      {
       "event": 14,
-      "pts": 64.9,
+      "pts": 65.7,
       "captain": "Tavernier",
-      "captain_xp": 12.7,
+      "captain_xp": 13.2,
       "captain_vs": "HUL (H)",
       "top": [
        {
         "name": "Tavernier",
+        "xp": 6.6
+       },
+       {
+        "name": "De Cuyper",
+        "xp": 6.5
+       },
+       {
+        "name": "Haaland",
+        "xp": 5.9
+       }
+      ]
+     },
+     {
+      "event": 15,
+      "pts": 62.8,
+      "captain": "Haaland",
+      "captain_xp": 12.9,
+      "captain_vs": "CHE (H)",
+      "top": [
+       {
+        "name": "Haaland",
         "xp": 6.4
        },
        {
         "name": "De Cuyper",
-        "xp": 6.2
+        "xp": 6.3
        },
        {
-        "name": "Groß",
-        "xp": 6.0
+        "name": "Wirtz",
+        "xp": 5.7
        }
       ]
      }
     ],
-    "total": 184.0,
-    "flags": [
-     {
-      "name": "Raya",
-      "chance": 50,
-      "news": "Shoulder injury - 50% chance of playing"
-     }
-    ]
+    "total": 193.1,
+    "flags": []
    },
    "7628837": {
     "gws": [
      {
-      "event": 12,
-      "pts": 54.8,
-      "captain": "De Cuyper",
-      "captain_xp": 12.0,
-      "captain_vs": "NEW (H)",
-      "top": [
-       {
-        "name": "De Cuyper",
-        "xp": 6.0
-       },
-       {
-        "name": "Rogers",
-        "xp": 5.3
-       },
-       {
-        "name": "Bogle",
-        "xp": 5.3
-       }
-      ]
-     },
-     {
       "event": 13,
-      "pts": 57.5,
+      "pts": 55.3,
       "captain": "Haaland",
-      "captain_xp": 14.4,
+      "captain_xp": 14.6,
       "captain_vs": "LEE (H)",
       "top": [
        {
         "name": "Haaland",
-        "xp": 7.2
+        "xp": 7.3
        },
        {
         "name": "Rogers",
-        "xp": 5.8
+        "xp": 5.6
        },
        {
         "name": "Tavernier",
-        "xp": 5.0
+        "xp": 5.2
        }
       ]
      },
      {
       "event": 14,
-      "pts": 61.4,
+      "pts": 57.8,
       "captain": "Tavernier",
-      "captain_xp": 12.7,
+      "captain_xp": 13.2,
       "captain_vs": "HUL (H)",
       "top": [
        {
         "name": "Tavernier",
-        "xp": 6.4
+        "xp": 6.6
        },
        {
         "name": "De Cuyper",
-        "xp": 6.2
+        "xp": 6.5
        },
        {
         "name": "Haaland",
         "xp": 5.9
        }
       ]
+     },
+     {
+      "event": 15,
+      "pts": 54.6,
+      "captain": "Haaland",
+      "captain_xp": 12.9,
+      "captain_vs": "CHE (H)",
+      "top": [
+       {
+        "name": "Haaland",
+        "xp": 6.4
+       },
+       {
+        "name": "De Cuyper",
+        "xp": 6.3
+       },
+       {
+        "name": "Barnes",
+        "xp": 5.4
+       }
+      ]
      }
     ],
-    "total": 173.7,
+    "total": 167.7,
     "flags": [
      {
-      "name": "Raya",
-      "chance": 50,
-      "news": "Shoulder injury - 50% chance of playing"
+      "name": "Bogle",
+      "chance": 0,
+      "news": "Suspended until 5 Dec"
      }
     ]
    },
    "7693414": {
     "gws": [
      {
-      "event": 12,
-      "pts": 35.4,
-      "captain": "B.Fernandes",
-      "captain_xp": 12.1,
-      "captain_vs": "BRE (H)",
-      "top": [
-       {
-        "name": "B.Fernandes",
-        "xp": 6.0
-       },
-       {
-        "name": "Rogers",
-        "xp": 5.3
-       },
-       {
-        "name": "Gibbs-White",
-        "xp": 4.4
-       }
-      ]
-     },
-     {
       "event": 13,
       "pts": 40.2,
       "captain": "Rogers",
-      "captain_xp": 11.6,
+      "captain_xp": 11.3,
       "captain_vs": "CRY (H)",
       "top": [
        {
         "name": "Rogers",
-        "xp": 5.8
-       },
-       {
-        "name": "B.Fernandes",
         "xp": 5.6
        },
        {
-        "name": "Virgil",
-        "xp": 5.3
+        "name": "Gibbs-White",
+        "xp": 5.6
+       },
+       {
+        "name": "B.Fernandes",
+        "xp": 5.5
        }
       ]
      },
      {
       "event": 14,
-      "pts": 37.9,
+      "pts": 37.6,
       "captain": "B.Fernandes",
-      "captain_xp": 13.5,
+      "captain_xp": 13.3,
       "captain_vs": "COV (H)",
       "top": [
        {
         "name": "B.Fernandes",
-        "xp": 6.8
-       },
-       {
-        "name": "Rogers",
-        "xp": 4.6
+        "xp": 6.7
        },
        {
         "name": "Gibbs-White",
+        "xp": 4.7
+       },
+       {
+        "name": "Rogers",
         "xp": 4.4
+       }
+      ]
+     },
+     {
+      "event": 15,
+      "pts": 38.0,
+      "captain": "B.Fernandes",
+      "captain_xp": 12.3,
+      "captain_vs": "CRY (A)",
+      "top": [
+       {
+        "name": "B.Fernandes",
+        "xp": 6.1
+       },
+       {
+        "name": "Gibbs-White",
+        "xp": 5.0
+       },
+       {
+        "name": "Raya",
+        "xp": 4.7
        }
       ]
      }
     ],
-    "total": 113.5,
+    "total": 115.8,
     "flags": [
      {
-      "name": "Raya",
-      "chance": 50,
-      "news": "Shoulder injury - 50% chance of playing"
+      "name": "James",
+      "chance": 0,
+      "news": "Knee injury - Unknown return date"
      },
      {
       "name": "João Pedro",
@@ -8433,95 +8870,79 @@
       "name": "Targett",
       "chance": 0,
       "news": "Ankle injury - Unknown return date"
-     },
-     {
-      "name": "James",
-      "chance": 0,
-      "news": "Knee injury - Unknown return date"
      }
     ]
    },
    "7592803": {
     "gws": [
      {
-      "event": 12,
-      "pts": 56.7,
-      "captain": "De Cuyper",
-      "captain_xp": 12.0,
-      "captain_vs": "NEW (H)",
-      "top": [
-       {
-        "name": "De Cuyper",
-        "xp": 6.0
-       },
-       {
-        "name": "Gabriel",
-        "xp": 5.9
-       },
-       {
-        "name": "Groß",
-        "xp": 5.9
-       }
-      ]
-     },
-     {
       "event": 13,
-      "pts": 59.1,
-      "captain": "Haaland",
-      "captain_xp": 14.4,
-      "captain_vs": "LEE (H)",
+      "pts": 61.1,
+      "captain": "Isak",
+      "captain_xp": 13.6,
+      "captain_vs": "SUN (H)",
       "top": [
        {
-        "name": "Haaland",
-        "xp": 7.2
+        "name": "Isak",
+        "xp": 6.8
+       },
+       {
+        "name": "Van Hecke",
+        "xp": 5.9
        },
        {
         "name": "Rogers",
-        "xp": 5.8
-       },
-       {
-        "name": "Gabriel",
-        "xp": 5.4
+        "xp": 5.6
        }
       ]
      },
      {
       "event": 14,
-      "pts": 62.1,
+      "pts": 62.9,
       "captain": "Tavernier",
-      "captain_xp": 12.7,
+      "captain_xp": 13.2,
       "captain_vs": "HUL (H)",
       "top": [
        {
         "name": "Tavernier",
+        "xp": 6.6
+       },
+       {
+        "name": "De Cuyper",
+        "xp": 6.5
+       },
+       {
+        "name": "Gabriel",
+        "xp": 6.0
+       }
+      ]
+     },
+     {
+      "event": 15,
+      "pts": 59.8,
+      "captain": "Gabriel",
+      "captain_xp": 12.9,
+      "captain_vs": "BOU (H)",
+      "top": [
+       {
+        "name": "Gabriel",
         "xp": 6.4
        },
        {
         "name": "De Cuyper",
-        "xp": 6.2
+        "xp": 6.3
        },
        {
-        "name": "Gabriel",
-        "xp": 6.2
+        "name": "Isak",
+        "xp": 6.1
        }
       ]
      }
     ],
-    "total": 177.9,
-    "flags": [
-     {
-      "name": "Raya",
-      "chance": 50,
-      "news": "Shoulder injury - 50% chance of playing"
-     },
-     {
-      "name": "Davis",
-      "chance": 75,
-      "news": "Calf injury - 75% chance of playing"
-     }
-    ]
+    "total": 183.8,
+    "flags": []
    }
   },
-  "generated_at": "2026-11-24 18:09 UTC"
+  "generated_at": "2026-11-30 14:49 UTC"
  }
 }
